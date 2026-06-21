@@ -1,0 +1,1036 @@
+[
+  {
+    "segment_index": 0,
+    "start": 0.0,
+    "end": 7.0,
+    "original_text": "6 minutes English from BBCLearningEnglish.com.",
+    "translations": {
+      "en": "6 minutes English from BBCLearningEnglish.com.",
+      "ta": "BBCLearningEnglish.com \u0b87\u0bb2\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 6 \u0ba8\u0bbf\u0bae\u0bbf\u0b9f \u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 1,
+    "start": 7.0,
+    "end": 13.200000000000001,
+    "original_text": "Hello, this is 6 minutes English from BBCLearningEnglish.",
+    "translations": {
+      "en": "Hello, this is 6 minutes English from BBCLearningEnglish.",
+      "ta": "\u0bb5\u0ba3\u0b95\u0bcd\u0b95\u0bae\u0bcd, \u0b87\u0ba4\u0bc1 BBCLearningEnglish \u0b87\u0bb2\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 6 \u0ba8\u0bbf\u0bae\u0bbf\u0b9f \u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 2,
+    "start": 13.200000000000001,
+    "end": 14.200000000000001,
+    "original_text": "I'm Beth.",
+    "translations": {
+      "en": "I'm Beth.",
+      "ta": "\u0ba8\u0bbe\u0ba9\u0bcd \u0baa\u0bc6\u0ba4\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 3,
+    "start": 14.200000000000001,
+    "end": 15.200000000000001,
+    "original_text": "And I'm Neil.",
+    "translations": {
+      "en": "And I'm Neil.",
+      "ta": "\u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0ba8\u0bbe\u0ba9\u0bcd \u0ba8\u0bc0\u0bb2\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 4,
+    "start": 15.200000000000001,
+    "end": 20.72,
+    "original_text": "Here I've spent a day in meetings, then shopping, then collecting the kids from school.",
+    "translations": {
+      "en": "Here I've spent a day in meetings, then shopping, then collecting the kids from school.",
+      "ta": "\u0b87\u0b99\u0bcd\u0b95\u0bc7 \u0ba8\u0bbe\u0ba9\u0bcd \u0b95\u0bc2\u0b9f\u0bcd\u0b9f\u0b99\u0bcd\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0b92\u0bb0\u0bc1 \u0ba8\u0bbe\u0bb3\u0bcd \u0b95\u0bb4\u0bbf\u0ba4\u0bcd\u0ba4\u0bc7\u0ba9\u0bcd, \u0baa\u0bbf\u0bb1\u0b95\u0bc1 \u0bb7\u0bbe\u0baa\u0bcd\u0baa\u0bbf\u0b99\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bc7\u0ba9\u0bcd, \u0baa\u0bbf\u0bb1\u0b95\u0bc1 \u0baa\u0bb3\u0bcd\u0bb3\u0bbf\u0baf\u0bbf\u0bb2\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0b95\u0bc1\u0bb4\u0ba8\u0bcd\u0ba4\u0bc8\u0b95\u0bb3\u0bc8 \u0b95\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b9a\u0bcd \u0b9a\u0bc6\u0ba9\u0bcd\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 5,
+    "start": 20.72,
+    "end": 22.2,
+    "original_text": "I'm exhausted, Beth.",
+    "translations": {
+      "en": "I'm exhausted, Beth.",
+      "ta": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b95\u0bb3\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1\u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0bc7\u0ba9\u0bcd, \u0baa\u0bc6\u0ba4\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 6,
+    "start": 22.2,
+    "end": 24.2,
+    "original_text": "What have you been doing today?",
+    "translations": {
+      "en": "What have you been doing today?",
+      "ta": "\u0b87\u0ba9\u0bcd\u0bb1\u0bc1 \u0b8e\u0ba9\u0bcd\u0ba9 \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bc1 \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0baf\u0bcd?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 7,
+    "start": 24.2,
+    "end": 27.92,
+    "original_text": "Oh, not much just sitting around, doing nothing.",
+    "translations": {
+      "en": "Oh, not much just sitting around, doing nothing.",
+      "ta": "\u0b93, \u0b92\u0ba9\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bbe\u0bae\u0bb2\u0bcd \u0b9a\u0bc1\u0bae\u0bcd\u0bae\u0bbe \u0b89\u0b9f\u0bcd\u0b95\u0bbe\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 8,
+    "start": 27.92,
+    "end": 29.48,
+    "original_text": "Relaxing and kicking back.",
+    "translations": {
+      "en": "Relaxing and kicking back.",
+      "ta": "\u0b86\u0b9a\u0bc1\u0bb5\u0bbe\u0b9a\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bbf \u0b89\u0ba4\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 9,
+    "start": 29.48,
+    "end": 30.48,
+    "original_text": "Relaxing.",
+    "translations": {
+      "en": "Relaxing.",
+      "ta": "\u0b93\u0baf\u0bcd\u0bb5\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 10,
+    "start": 29.0,
+    "end": 30.76,
+    "original_text": "If don't you have any work to do?",
+    "translations": {
+      "en": "If don't you have any work to do?",
+      "ta": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0bb5\u0bc7\u0bb2\u0bc8 \u0b8e\u0ba4\u0bc1\u0bb5\u0bc1\u0bae\u0bcd \u0b87\u0bb2\u0bcd\u0bb2\u0bc8 \u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 11,
+    "start": 30.76,
+    "end": 34.92,
+    "original_text": "It may not look at Neil, but I'm actually as busy as a bee.",
+    "translations": {
+      "en": "It may not look at Neil, but I'm actually as busy as a bee.",
+      "ta": "\u0b85\u0ba4\u0bc1 \u0ba8\u0bc0\u0bb2\u0bc8\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bbe\u0bae\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bb2\u0bbe\u0bae\u0bcd, \u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0ba8\u0bbe\u0ba9\u0bcd \u0b89\u0ba3\u0bcd\u0bae\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b92\u0bb0\u0bc1 \u0ba4\u0bc7\u0ba9\u0bc0\u0baf\u0bc8\u0baa\u0bcd \u0baa\u0bcb\u0bb2 \u0baa\u0bbf\u0bb8\u0bbf\u0baf\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 12,
+    "start": 34.92,
+    "end": 39.96,
+    "original_text": "If you've seen nature documentaries about worker bees flying from flower to flower,",
+    "translations": {
+      "en": "If you've seen nature documentaries about worker bees flying from flower to flower,",
+      "ta": "\u0baa\u0bc2\u0bb5\u0bbf\u0bb2\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0baa\u0bc2\u0bb5\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0bb1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0ba4\u0bca\u0bb4\u0bbf\u0bb2\u0bbe\u0bb3\u0bbf \u0ba4\u0bc7\u0ba9\u0bc0\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf\u0baf \u0b87\u0baf\u0bb1\u0bcd\u0b95\u0bc8 \u0b86\u0bb5\u0ba3\u0baa\u0bcd\u0baa\u0b9f\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 13,
+    "start": 39.96,
+    "end": 43.88,
+    "original_text": "you probably think animals are always on the move.",
+    "translations": {
+      "en": "you probably think animals are always on the move.",
+      "ta": "\u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bcd \u0b8e\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1\u0bae\u0bcd \u0b87\u0baf\u0b95\u0bcd\u0b95\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bbe\u0b95 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba8\u0bbf\u0ba9\u0bc8\u0b95\u0bcd\u0b95\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 14,
+    "start": 43.88,
+    "end": 49.68,
+    "original_text": "But the surprising truth is, away from the cameras, most animals spend most of their time",
+    "translations": {
+      "en": "But the surprising truth is, away from the cameras, most animals spend most of their time",
+      "ta": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0b86\u0b9a\u0bcd\u0b9a\u0bb0\u0bbf\u0baf\u0bae\u0bbe\u0ba9 \u0b89\u0ba3\u0bcd\u0bae\u0bc8 \u0b8e\u0ba9\u0bcd\u0ba9\u0bb5\u0bc6\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd, \u0b95\u0bc7\u0bae\u0bb0\u0bbe\u0b95\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b85\u0baa\u0bcd\u0baa\u0bbe\u0bb2\u0bcd, \u0baa\u0bc6\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bbe\u0bb2\u0bbe\u0ba9 \u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bcd \u0b85\u0ba4\u0bbf\u0b95 \u0ba8\u0bc7\u0bb0\u0ba4\u0bcd\u0ba4\u0bc8 \u0b9a\u0bc6\u0bb2\u0bb5\u0bbf\u0b9f\u0bc1\u0b95\u0bbf\u0ba9\u0bcd\u0bb1\u0ba9"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 15,
+    "start": 49.68,
+    "end": 51.760000000000005,
+    "original_text": "doing absolutely nothing at all.",
+    "translations": {
+      "en": "doing absolutely nothing at all.",
+      "ta": "\u0bae\u0bc1\u0bb1\u0bcd\u0bb1\u0bbf\u0bb2\u0bc1\u0bae\u0bcd \u0b8e\u0ba4\u0bc1\u0bb5\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 16,
+    "start": 51.760000000000005,
+    "end": 55.879999999999995,
+    "original_text": "In the natural world, where finding food and shelter is hard work,",
+    "translations": {
+      "en": "In the natural world, where finding food and shelter is hard work,",
+      "ta": "\u0b87\u0baf\u0bb1\u0bcd\u0b95\u0bc8 \u0b89\u0bb2\u0b95\u0bbf\u0bb2\u0bcd, \u0b89\u0ba3\u0bb5\u0bc1 \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0ba4\u0b99\u0bcd\u0b95\u0bc1\u0bae\u0bbf\u0b9f\u0bae\u0bcd \u0b95\u0ba3\u0bcd\u0b9f\u0bc1\u0baa\u0bbf\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0ba4\u0bc1 \u0b95\u0b9f\u0bbf\u0ba9\u0bae\u0bbe\u0ba9 \u0bb5\u0bc7\u0bb2\u0bc8."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 17,
+    "start": 55.879999999999995,
+    "end": 59.08,
+    "original_text": "why have some animals evolved to do nothing?",
+    "translations": {
+      "en": "why have some animals evolved to do nothing?",
+      "ta": "\u0b8f\u0ba9\u0bcd \u0b9a\u0bbf\u0bb2 \u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bcd \u0b8e\u0ba4\u0bc1\u0bb5\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bbe\u0bae\u0bb2\u0bcd \u0baa\u0bb0\u0bbf\u0ba3\u0bae\u0bbf\u0ba4\u0bcd\u0ba4\u0ba9?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 18,
+    "start": 58.0,
+    "end": 63.0,
+    "original_text": "And if it's good enough for animals, would being lazy work for humans too?",
+    "translations": {
+      "en": "And if it's good enough for animals, would being lazy work for humans too?",
+      "ta": "\u0b85\u0ba4\u0bc1 \u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0bcb\u0ba4\u0bc1\u0bae\u0bbe\u0ba9\u0ba4\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd, \u0b9a\u0bcb\u0bae\u0bcd\u0baa\u0bc7\u0bb1\u0bbf\u0ba4\u0bcd\u0ba4\u0ba9\u0bae\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bc1 \u0bae\u0ba9\u0bbf\u0ba4\u0bb0\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0bb5\u0bc7\u0bb2\u0bc8 \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bc1\u0bae\u0bbe?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 19,
+    "start": 63.0,
+    "end": 68.56,
+    "original_text": "That's what we'll be discussing in this program and as usual we'll be learning some useful",
+    "translations": {
+      "en": "That's what we'll be discussing in this program and as usual we'll be learning some useful",
+      "ta": "\u0b87\u0ba4\u0bc8\u0ba4\u0bcd\u0ba4\u0bbe\u0ba9\u0bcd \u0b87\u0ba8\u0bcd\u0ba4 \u0ba4\u0bbf\u0b9f\u0bcd\u0b9f\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bbf\u0bb5\u0bbe\u0ba4\u0bbf\u0baa\u0bcd\u0baa\u0bcb\u0bae\u0bcd, \u0bb5\u0bb4\u0b95\u0bcd\u0b95\u0bae\u0bcd \u0baa\u0bcb\u0bb2\u0bcd \u0b9a\u0bbf\u0bb2 \u0baa\u0baf\u0ba9\u0bc1\u0bb3\u0bcd\u0bb3 \u0bb5\u0bbf\u0bb7\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bc8\u0b95\u0bcd \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0bb5\u0bcb\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 20,
+    "start": 68.56,
+    "end": 70.4,
+    "original_text": "new vocabulary as well.",
+    "translations": {
+      "en": "new vocabulary as well.",
+      "ta": "\u0baa\u0bc1\u0ba4\u0bbf\u0baf \u0b9a\u0bca\u0bb1\u0bcd\u0b95\u0bb3\u0b9e\u0bcd\u0b9a\u0bbf\u0baf\u0bae\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 21,
+    "start": 70.4,
+    "end": 75.12,
+    "original_text": "But first, let me work up the energy to ask you a question, Neil.",
+    "translations": {
+      "en": "But first, let me work up the energy to ask you a question, Neil.",
+      "ta": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0bae\u0bc1\u0ba4\u0bb2\u0bbf\u0bb2\u0bcd, \u0ba8\u0bc0\u0bb2\u0bcd, \u0b89\u0ba9\u0bcd\u0ba9\u0bbf\u0b9f\u0bae\u0bcd \u0b92\u0bb0\u0bc1 \u0b95\u0bc7\u0bb3\u0bcd\u0bb5\u0bbf \u0b95\u0bc7\u0b9f\u0bcd\u0b95 \u0ba8\u0bbe\u0ba9\u0bcd \u0b86\u0bb1\u0bcd\u0bb1\u0bb2\u0bc8\u0ba4\u0bcd \u0ba4\u0bb0\u0bc1\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 22,
+    "start": 75.12,
+    "end": 79.6,
+    "original_text": "Of course, some animals have a reputation for lounging about.",
+    "translations": {
+      "en": "Of course, some animals have a reputation for lounging about.",
+      "ta": "\u0ba8\u0bbf\u0b9a\u0bcd\u0b9a\u0baf\u0bae\u0bbe\u0b95, \u0b9a\u0bbf\u0bb2 \u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bcd \u0b9a\u0bc1\u0bb1\u0bcd\u0bb1\u0bbf\u0ba4\u0bcd \u0ba4\u0bbf\u0bb0\u0bbf\u0bb5\u0ba4\u0bbf\u0bb2\u0bcd \u0ba8\u0bb1\u0bcd\u0baa\u0bc6\u0baf\u0bb0\u0bc8\u0b95\u0bcd \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bc1\u0bb3\u0bcd\u0bb3\u0ba9."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 23,
+    "start": 79.6,
+    "end": 84.0,
+    "original_text": "Lions, for example, can sleep up to 20 hours a day.",
+    "translations": {
+      "en": "Lions, for example, can sleep up to 20 hours a day.",
+      "ta": "\u0b89\u0ba4\u0bbe\u0bb0\u0ba3\u0bae\u0bbe\u0b95, \u0b9a\u0bbf\u0b99\u0bcd\u0b95\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b92\u0bb0\u0bc1 \u0ba8\u0bbe\u0bb3\u0bc8\u0b95\u0bcd\u0b95\u0bc1 20 \u0bae\u0ba3\u0bbf \u0ba8\u0bc7\u0bb0\u0bae\u0bcd \u0bb5\u0bb0\u0bc8 \u0ba4\u0bc2\u0b99\u0bcd\u0b95\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 24,
+    "start": 84.0,
+    "end": 87.84,
+    "original_text": "But what is the slowest moving animal on earth?",
+    "translations": {
+      "en": "But what is the slowest moving animal on earth?",
+      "ta": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0baa\u0bc2\u0bae\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0bae\u0bc6\u0ba4\u0bc1\u0bb5\u0bbe\u0b95 \u0ba8\u0b95\u0bb0\u0bc1\u0bae\u0bcd \u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bc1 \u0b8e\u0ba4\u0bc1?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 25,
+    "start": 87.84,
+    "end": 89.84,
+    "original_text": "You",
+    "translations": {
+      "en": "You",
+      "ta": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 26,
+    "start": 87.0,
+    "end": 95.5,
+    "original_text": "Is it a, the giant tortoise? B, the three-toed sloth? Or C, the koala?",
+    "translations": {
+      "en": "Is it a, the giant tortoise? B, the three-toed sloth? Or C, the koala?",
+      "ta": "\u0b87\u0ba4\u0bc1 \u0b92\u0bb0\u0bc1 \u0baa\u0bc6\u0bb0\u0bbf\u0baf \u0b86\u0bae\u0bc8\u0baf\u0bbe? \u0baa\u0bbf, \u0bae\u0bc2\u0ba9\u0bcd\u0bb1\u0bc1 \u0b95\u0bbe\u0bb2\u0bcd \u0b9a\u0bcb\u0bae\u0bcd\u0baa\u0bb2\u0bcd? \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b9a\u0bbf, \u0b95\u0bcb\u0bb2\u0bbe?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 27,
+    "start": 95.5,
+    "end": 99.0,
+    "original_text": "Well, I think it's the three-toed sloth.",
+    "translations": {
+      "en": "Well, I think it's the three-toed sloth.",
+      "ta": "\u0b9a\u0bb0\u0bbf, \u0b87\u0ba4\u0bc1 \u0bae\u0bc2\u0ba9\u0bcd\u0bb1\u0bc1 \u0b95\u0bbe\u0bb2\u0bcd \u0b9a\u0bcb\u0bae\u0bcd\u0baa\u0bb2\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba8\u0bbf\u0ba9\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 28,
+    "start": 99.0,
+    "end": 103.5,
+    "original_text": "Okay, Neil. I'll reveal the correct answer at the end of the program.",
+    "translations": {
+      "en": "Okay, Neil. I'll reveal the correct answer at the end of the program.",
+      "ta": "\u0b9a\u0bb0\u0bbf, \u0ba8\u0bc0\u0bb2\u0bcd. \u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0b9a\u0bcd\u0b9a\u0bbf\u0baf\u0bbf\u0ba9\u0bcd \u0bae\u0bc1\u0b9f\u0bbf\u0bb5\u0bbf\u0bb2\u0bcd \u0b9a\u0bb0\u0bbf\u0baf\u0bbe\u0ba9 \u0baa\u0ba4\u0bbf\u0bb2\u0bc8\u0b9a\u0bcd \u0b9a\u0bca\u0bb2\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 29,
+    "start": 103.5,
+    "end": 114.0,
+    "original_text": "Now, it's no surprise that lazy lions love relaxing, but even animals with reputations for being busy spend time doing nothing.",
+    "translations": {
+      "en": "Now, it's no surprise that lazy lions love relaxing, but even animals with reputations for being busy spend time doing nothing.",
+      "ta": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1, \u200b\u200b\u0b9a\u0bcb\u0bae\u0bcd\u0baa\u0bc7\u0bb1\u0bbf \u0b9a\u0bbf\u0b99\u0bcd\u0b95\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b93\u0baf\u0bcd\u0bb5\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95 \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0bb5\u0ba4\u0bbf\u0bb2\u0bcd \u0b86\u0b9a\u0bcd\u0b9a\u0bb0\u0bbf\u0baf\u0bae\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8, \u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0baa\u0bbf\u0bb8\u0bbf\u0baf\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bb1\u0bcd\u0b95\u0bbe\u0b95 \u0ba8\u0bb1\u0bcd\u0baa\u0bc6\u0baf\u0bb0\u0bcd \u0baa\u0bc6\u0bb1\u0bcd\u0bb1 \u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bcd \u0b95\u0bc2\u0b9f \u0b92\u0ba9\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bbe\u0bae\u0bb2\u0bcd \u0ba8\u0bc7\u0bb0\u0ba4\u0bcd\u0ba4\u0bc8 \u0b9a\u0bc6\u0bb2\u0bb5\u0bbf\u0b9f\u0bc1\u0b95\u0bbf\u0ba9\u0bcd\u0bb1\u0ba9."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 30,
+    "start": 114.0,
+    "end": 117.0,
+    "original_text": "Look carefully into an answers nest.",
+    "translations": {
+      "en": "Look carefully into an answers nest.",
+      "ta": "\u0b92\u0bb0\u0bc1 \u0baa\u0ba4\u0bbf\u0bb2\u0bcd \u0b95\u0bc2\u0b9f\u0bcd\u0b9f\u0bc8 \u0b95\u0bb5\u0ba9\u0bae\u0bbe\u0b95 \u0baa\u0bbe\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 31,
+    "start": 117.0,
+    "end": 121.0,
+    "original_text": "You'll see around half of them just sitting there motionless.",
+    "translations": {
+      "en": "You'll see around half of them just sitting there motionless.",
+      "ta": "\u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0baa\u0bbe\u0ba4\u0bbf \u0baa\u0bc7\u0bb0\u0bcd \u0b85\u0b9a\u0bc8\u0baf\u0bbe\u0bae\u0bb2\u0bcd \u0b85\u0bae\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bc8 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bbe\u0ba3\u0bcd\u0baa\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 32,
+    "start": 121.0,
+    "end": 126.0,
+    "original_text": "He is Professor Dan Chabano, an expert in insect behavior,",
+    "translations": {
+      "en": "He is Professor Dan Chabano, an expert in insect behavior,",
+      "ta": "\u0b85\u0bb5\u0bb0\u0bcd \u0baa\u0bc7\u0bb0\u0bbe\u0b9a\u0bbf\u0bb0\u0bbf\u0baf\u0bb0\u0bcd \u0b9f\u0bbe\u0ba9\u0bcd \u0b9a\u0bbe\u0baa\u0bbe\u0ba9\u0bcb, \u0baa\u0bc2\u0b9a\u0bcd\u0b9a\u0bbf \u0ba8\u0b9f\u0ba4\u0bcd\u0ba4\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0ba8\u0bbf\u0baa\u0bc1\u0ba3\u0bb0\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 33,
+    "start": 126.0,
+    "end": 129.0,
+    "original_text": "discussing the lazy rock ant with Emily Knight,",
+    "translations": {
+      "en": "discussing the lazy rock ant with Emily Knight,",
+      "ta": "\u0b8e\u0bae\u0bbf\u0bb2\u0bbf \u0ba8\u0bc8\u0b9f\u0bcd\u0b9f\u0bc1\u0b9f\u0ba9\u0bcd \u0b9a\u0bcb\u0bae\u0bcd\u0baa\u0bc7\u0bb1\u0bbf \u0baa\u0bbe\u0bb1\u0bc8 \u0b8e\u0bb1\u0bc1\u0bae\u0bcd\u0baa\u0bc1 \u0baa\u0bb1\u0bcd\u0bb1\u0bbf \u0bb5\u0bbf\u0bb5\u0bbe\u0ba4\u0bbf\u0ba4\u0bcd\u0ba4\u0bb2\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 34,
+    "start": 129.0,
+    "end": 133.0,
+    "original_text": "presenter of BBC Radio 4 program Nature Bank.",
+    "translations": {
+      "en": "presenter of BBC Radio 4 program Nature Bank.",
+      "ta": "\u0baa\u0bbf\u0baa\u0bbf\u0b9a\u0bbf \u0bb0\u0bc7\u0b9f\u0bbf\u0baf\u0bcb 4 \u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0b9a\u0bcd\u0b9a\u0bbf\u0baf\u0bbe\u0ba9 \u0ba8\u0bc7\u0b9a\u0bcd\u0b9a\u0bb0\u0bcd \u0bb5\u0b99\u0bcd\u0b95\u0bbf\u0baf\u0bbf\u0ba9\u0bcd \u0ba4\u0bca\u0b95\u0bc1\u0baa\u0bcd\u0baa\u0bbe\u0bb3\u0bb0\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 35,
+    "start": 136.0,
+    "end": 138.0,
+    "original_text": "Dan's research has focused on ant colonies,",
+    "translations": {
+      "en": "Dan's research has focused on ant colonies,",
+      "ta": "\u0b9f\u0bbe\u0ba9\u0bbf\u0ba9\u0bcd \u0b86\u0bb0\u0bbe\u0baf\u0bcd\u0b9a\u0bcd\u0b9a\u0bbf \u0b8e\u0bb1\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bcd \u0b95\u0bbe\u0bb2\u0ba9\u0bbf\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0b95\u0bb5\u0ba9\u0bae\u0bcd \u0b9a\u0bc6\u0bb2\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 36,
+    "start": 138.0,
+    "end": 141.0,
+    "original_text": "a species called Temnithorax regardless of the rock ant.",
+    "translations": {
+      "en": "a species called Temnithorax regardless of the rock ant.",
+      "ta": "\u0baa\u0bbe\u0bb1\u0bc8 \u0b8e\u0bb1\u0bc1\u0bae\u0bcd\u0baa\u0bc8\u0baa\u0bcd \u0baa\u0bca\u0bb0\u0bc1\u0b9f\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bbe\u0bae\u0bb2\u0bcd \u0b9f\u0bc6\u0bae\u0bcd\u0ba9\u0bbf\u0ba4\u0bcb\u0bb0\u0bbe\u0b95\u0bcd\u0bb8\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0b85\u0bb4\u0bc8\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd \u0b92\u0bb0\u0bc1 \u0b87\u0ba9\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 37,
+    "start": 141.0,
+    "end": 144.0,
+    "original_text": "I think answers are a symbol of industrialists.",
+    "translations": {
+      "en": "I think answers are a symbol of industrialists.",
+      "ta": "\u0baa\u0ba4\u0bbf\u0bb2\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bca\u0bb4\u0bbf\u0bb2\u0ba4\u0bbf\u0baa\u0bb0\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b85\u0b9f\u0bc8\u0baf\u0bbe\u0bb3\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba8\u0bbe\u0ba9\u0bcd \u0ba8\u0bbf\u0ba9\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 38,
+    "start": 144.0,
+    "end": 147.0,
+    "original_text": "They have this whole tiny little society going on.",
+    "translations": {
+      "en": "They have this whole tiny little society going on.",
+      "ta": "\u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0ba8\u0bcd\u0ba4 \u0bae\u0bc1\u0bb4\u0bc1 \u0b9a\u0bbf\u0bb1\u0bbf\u0baf \u0b9a\u0bae\u0bc2\u0b95\u0bae\u0bcd \u0ba8\u0b9f\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 39,
+    "start": 146.0,
+    "end": 147.68,
+    "original_text": "It's kind of similar to ours.",
+    "translations": {
+      "en": "It's kind of similar to ours.",
+      "ta": "\u0b87\u0ba4\u0bc1 \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b9f\u0bc8\u0baf\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bcb\u0ba9\u0bcd\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 40,
+    "start": 147.68,
+    "end": 150.08,
+    "original_text": "If some idealized version of what humans might be,",
+    "translations": {
+      "en": "If some idealized version of what humans might be,",
+      "ta": "\u0bae\u0ba9\u0bbf\u0ba4\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9\u0bb5\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bb2\u0bbe\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bb1\u0bcd\u0b95\u0bc1 \u0b9a\u0bbf\u0bb2 \u0b9a\u0bbf\u0bb1\u0ba8\u0bcd\u0ba4 \u0baa\u0ba4\u0bbf\u0baa\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bcd \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 41,
+    "start": 150.08,
+    "end": 152.56,
+    "original_text": "if we could only pull it together in all work together,",
+    "translations": {
+      "en": "if we could only pull it together in all work together,",
+      "ta": "\u0b8e\u0bb2\u0bcd\u0bb2\u0bbe \u0bb5\u0bc7\u0bb2\u0bc8\u0b95\u0bb3\u0bbf\u0bb2\u0bc1\u0bae\u0bcd \u0ba8\u0bbe\u0bae\u0bcd \u0b85\u0ba4\u0bc8 \u0b92\u0ba9\u0bcd\u0bb1\u0bbe\u0b95 \u0b87\u0ba3\u0bc8\u0b95\u0bcd\u0b95 \u0bae\u0bc1\u0b9f\u0bbf\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 42,
+    "start": 152.56,
+    "end": 154.56,
+    "original_text": "we could be as industrial as the ends.",
+    "translations": {
+      "en": "we could be as industrial as the ends.",
+      "ta": "\u0ba8\u0bbe\u0bae\u0bcd \u0bae\u0bc1\u0ba9\u0bc8\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bcb\u0bb2 \u0ba4\u0bca\u0bb4\u0bbf\u0bb2\u0bcd\u0ba4\u0bc1\u0bb1\u0bc8\u0baf\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95 \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 43,
+    "start": 154.56,
+    "end": 155.84,
+    "original_text": "But then when you look at it,",
+    "translations": {
+      "en": "But then when you look at it,",
+      "ta": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b85\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd\u0baa\u0bcb\u0ba4\u0bc1,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 44,
+    "start": 155.84,
+    "end": 157.44,
+    "original_text": "roughly about half the colonies",
+    "translations": {
+      "en": "roughly about half the colonies",
+      "ta": "\u0b8f\u0bb1\u0b95\u0bcd\u0b95\u0bc1\u0bb1\u0bc8\u0baf \u0baa\u0bbe\u0ba4\u0bbf \u0b95\u0bbe\u0bb2\u0ba9\u0bbf\u0b95\u0bb3\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 45,
+    "start": 157.44,
+    "end": 158.88,
+    "original_text": "and activate it in a given time.",
+    "translations": {
+      "en": "and activate it in a given time.",
+      "ta": "\u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b95\u0bc1\u0bb1\u0bbf\u0baa\u0bcd\u0baa\u0bbf\u0b9f\u0bcd\u0b9f \u0ba8\u0bc7\u0bb0\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0b85\u0ba4\u0bc8 \u0b9a\u0bc6\u0baf\u0bb2\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bb5\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 46,
+    "start": 162.32,
+    "end": 165.64,
+    "original_text": "We think ants are industrious or hardworking.",
+    "translations": {
+      "en": "We think ants are industrious or hardworking.",
+      "ta": "\u0b8e\u0bb1\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bcd \u0b89\u0bb4\u0bc8\u0baa\u0bcd\u0baa\u0bbe\u0bb3\u0bbf\u0b95\u0bb3\u0bcd \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b95\u0b9f\u0bbf\u0ba9 \u0b89\u0bb4\u0bc8\u0baa\u0bcd\u0baa\u0bbe\u0bb3\u0bbf\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba8\u0bbf\u0ba9\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 47,
+    "start": 165.64,
+    "end": 170.04,
+    "original_text": "Groups of ants called colonies seem tiny, perfect societies",
+    "translations": {
+      "en": "Groups of ants called colonies seem tiny, perfect societies",
+      "ta": "\u0b95\u0bbe\u0bb2\u0ba9\u0bbf\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd \u0b8e\u0bb1\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b95\u0bc1\u0bb4\u0bc1\u0b95\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bbf\u0bb1\u0bbf\u0baf, \u0b9a\u0bb0\u0bbf\u0baf\u0bbe\u0ba9 \u0b9a\u0bae\u0bc2\u0b95\u0b99\u0bcd\u0b95\u0bb3\u0bbe\u0b95\u0ba4\u0bcd \u0ba4\u0bcb\u0ba9\u0bcd\u0bb1\u0bc1\u0b95\u0bbf\u0ba9\u0bcd\u0bb1\u0ba9"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 48,
+    "start": 170.04,
+    "end": 173.4,
+    "original_text": "where everyone works hard for the good of the group.",
+    "translations": {
+      "en": "where everyone works hard for the good of the group.",
+      "ta": "\u0b85\u0b99\u0bcd\u0b95\u0bc1 \u0b95\u0bc1\u0bb4\u0bc1\u0bb5\u0bbf\u0ba9\u0bcd \u0ba8\u0bb2\u0ba9\u0bc1\u0b95\u0bcd\u0b95\u0bbe\u0b95 \u0b85\u0ba9\u0bc8\u0bb5\u0bb0\u0bc1\u0bae\u0bcd \u0b95\u0b9f\u0bc1\u0bae\u0bc8\u0baf\u0bbe\u0b95 \u0b89\u0bb4\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 49,
+    "start": 173.4,
+    "end": 175.8,
+    "original_text": "Then why are so many of them inactive?",
+    "translations": {
+      "en": "Then why are so many of them inactive?",
+      "ta": "\u0b85\u0baa\u0bcd\u0baa\u0b9f\u0bbf\u0baf\u0bbe\u0ba9\u0bbe\u0bb2\u0bcd \u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0baa\u0bb2\u0bb0\u0bcd \u0b8f\u0ba9\u0bcd \u0b9a\u0bc6\u0baf\u0bb2\u0bcd\u0baa\u0b9f\u0bbe\u0bae\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 50,
+    "start": 175.0,
+    "end": 182.84,
+    "original_text": "One possible answer is that their reserve ants ready to step in if disease or disaster strike.",
+    "translations": {
+      "en": "One possible answer is that their reserve ants ready to step in if disease or disaster strike.",
+      "ta": "\u0b92\u0bb0\u0bc1 \u0b9a\u0bbe\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0bae\u0bbe\u0ba9 \u0baa\u0ba4\u0bbf\u0bb2\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9\u0bb5\u0bc6\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd, \u0b85\u0bb5\u0bb1\u0bcd\u0bb1\u0bbf\u0ba9\u0bcd \u0b87\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc1 \u0b8e\u0bb1\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bcd \u0ba8\u0bcb\u0baf\u0bcd \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0baa\u0bc7\u0bb0\u0bb4\u0bbf\u0bb5\u0bc1 \u0b8f\u0bb1\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0bbe\u0bb2\u0bcd \u0b85\u0b9f\u0bbf\u0baf\u0bc6\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1 \u0bb5\u0bc8\u0b95\u0bcd\u0b95 \u0ba4\u0baf\u0bbe\u0bb0\u0bbe\u0b95 \u0b89\u0bb3\u0bcd\u0bb3\u0ba9."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 51,
+    "start": 182.84,
+    "end": 187.56,
+    "original_text": "But could it simply be that they don't work because they don't need to?",
+    "translations": {
+      "en": "But could it simply be that they don't work because they don't need to?",
+      "ta": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0b85\u0bb5\u0bc8 \u0ba4\u0bc7\u0bb5\u0bc8\u0baf\u0bbf\u0bb2\u0bcd\u0bb2\u0bbe\u0ba4\u0ba4\u0bbe\u0bb2\u0bcd \u0b85\u0bb5\u0bc8 \u0bb5\u0bc7\u0bb2\u0bc8 \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bbe\u0bae\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95 \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bc1\u0bae\u0bbe?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 52,
+    "start": 187.56,
+    "end": 191.24,
+    "original_text": "Would you get out of bed on Monday morning if you didn't have to?",
+    "translations": {
+      "en": "Would you get out of bed on Monday morning if you didn't have to?",
+      "ta": "\u0ba4\u0bbf\u0b99\u0bcd\u0b95\u0b9f\u0bcd\u0b95\u0bbf\u0bb4\u0bae\u0bc8 \u0b95\u0bbe\u0bb2\u0bc8 \u0baa\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0b8e\u0bb4\u0bc1\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bbf\u0baf \u0b85\u0bb5\u0b9a\u0bbf\u0baf\u0bae\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8\u0baf\u0bbe?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 53,
+    "start": 191.24,
+    "end": 198.2,
+    "original_text": "Maybe the ants can teach us a thing or two about relaxing, but would it get boring just sitting around all day?",
+    "translations": {
+      "en": "Maybe the ants can teach us a thing or two about relaxing, but would it get boring just sitting around all day?",
+      "ta": "\u0b8e\u0bb1\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bcd \u0b93\u0baf\u0bcd\u0bb5\u0bc6\u0b9f\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf \u0b92\u0ba9\u0bcd\u0bb1\u0bc1 \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b87\u0bb0\u0ba3\u0bcd\u0b9f\u0bc1 \u0bb5\u0bbf\u0bb7\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0ba8\u0bae\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bcd \u0b95\u0bb1\u0bcd\u0baa\u0bbf\u0b95\u0bcd\u0b95\u0b95\u0bcd\u0b95\u0bc2\u0b9f\u0bc1\u0bae\u0bcd, \u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0ba8\u0bbe\u0bb3\u0bcd \u0bae\u0bc1\u0bb4\u0bc1\u0bb5\u0ba4\u0bc1\u0bae\u0bcd \u0b89\u0b9f\u0bcd\u0b95\u0bbe\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bc1 \u0b9a\u0bb2\u0bbf\u0baa\u0bcd\u0baa\u0bc8 \u0b8f\u0bb1\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bbe?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 54,
+    "start": 198.2,
+    "end": 202.2,
+    "original_text": "Not according to psychologist Dr Sandy Mann.",
+    "translations": {
+      "en": "Not according to psychologist Dr Sandy Mann.",
+      "ta": "\u0b89\u0bb3\u0bb5\u0bbf\u0baf\u0bb2\u0bbe\u0bb3\u0bb0\u0bcd \u0b9f\u0bbe\u0b95\u0bcd\u0b9f\u0bb0\u0bcd \u0b9a\u0bbe\u0ba3\u0bcd\u0b9f\u0bbf \u0bae\u0bbe\u0ba9\u0bcd \u0b95\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0b85\u0bb2\u0bcd\u0bb2."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 55,
+    "start": 202.2,
+    "end": 205.4,
+    "original_text": "She thinks being productive, working to prove.",
+    "translations": {
+      "en": "She thinks being productive, working to prove.",
+      "ta": "\u0b85\u0bb5\u0bb3\u0bcd \u0b89\u0bb1\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0bbf \u0b9a\u0bc6\u0baf\u0bcd\u0baf \u0ba8\u0bbf\u0ba9\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb3\u0bcd, \u0ba8\u0bbf\u0bb0\u0bc2\u0baa\u0bbf\u0b95\u0bcd\u0b95 \u0bb5\u0bc7\u0bb2\u0bc8 \u0b9a\u0bc6\u0baf\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 56,
+    "start": 205.0,
+    "end": 209.8,
+    "original_text": "due to lots for the amount of resources we use is overrated.",
+    "translations": {
+      "en": "due to lots for the amount of resources we use is overrated.",
+      "ta": "\u0ba8\u0bbe\u0bae\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0bb5\u0bb3\u0b99\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b85\u0bb3\u0bb5\u0bc1 \u0b85\u0ba4\u0bbf\u0b95\u0bae\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bbe\u0bb2\u0bcd, \u0bae\u0bbf\u0b95\u0bc8\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0bc1\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 57,
+    "start": 209.8,
+    "end": 211.92,
+    "original_text": "Borden has its benefits too.",
+    "translations": {
+      "en": "Borden has its benefits too.",
+      "ta": "\u0baa\u0bcb\u0bb0\u0bcd\u0b9f\u0ba9\u0bcd \u0b85\u0ba4\u0ba9\u0bcd \u0ba8\u0ba9\u0bcd\u0bae\u0bc8\u0b95\u0bb3\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bc1\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 58,
+    "start": 211.92,
+    "end": 215.88,
+    "original_text": "As she explains to BBC Radio for Program Nature Bank.",
+    "translations": {
+      "en": "As she explains to BBC Radio for Program Nature Bank.",
+      "ta": "\u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0b9a\u0bcd\u0b9a\u0bbf \u0ba8\u0bc7\u0b9a\u0bcd\u0b9a\u0bb0\u0bcd \u0bb5\u0b99\u0bcd\u0b95\u0bbf\u0b95\u0bcd\u0b95\u0bbe\u0b95 \u0baa\u0bbf\u0baa\u0bbf\u0b9a\u0bbf \u0bb0\u0bc7\u0b9f\u0bbf\u0baf\u0bcb\u0bb5\u0bbf\u0b9f\u0bae\u0bcd \u0b85\u0bb5\u0bb0\u0bcd \u0bb5\u0bbf\u0bb3\u0b95\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 59,
+    "start": 217.32,
+    "end": 221.92000000000002,
+    "original_text": "Would a humans have invented bread or beer or fire,",
+    "translations": {
+      "en": "Would a humans have invented bread or beer or fire,",
+      "ta": "\u0b92\u0bb0\u0bc1 \u0bae\u0ba9\u0bbf\u0ba4\u0bb0\u0bcd \u0bb0\u0bca\u0b9f\u0bcd\u0b9f\u0bbf \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0baa\u0bc0\u0bb0\u0bcd \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0ba8\u0bc6\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc8 \u0b95\u0ba3\u0bcd\u0b9f\u0bc1\u0baa\u0bbf\u0b9f\u0bbf\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bbe\u0bb0\u0bbe?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 60,
+    "start": 221.92000000000002,
+    "end": 225.0,
+    "original_text": "you know, if we hadn't been bored and were wondering,",
+    "translations": {
+      "en": "you know, if we hadn't been bored and were wondering,",
+      "ta": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bc1\u0bae\u0bcd, \u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bb2\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bc8\u0baf\u0bbe\u0bae\u0bb2\u0bcd, \u0b86\u0b9a\u0bcd\u0b9a\u0bb0\u0bbf\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 61,
+    "start": 225.0,
+    "end": 227.04,
+    "original_text": "what will happen if we mix this with this?",
+    "translations": {
+      "en": "what will happen if we mix this with this?",
+      "ta": "\u0b87\u0ba4\u0bc8 \u0b87\u0ba4\u0ba9\u0bc1\u0b9f\u0ba9\u0bcd \u0b95\u0bb2\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0ba8\u0b9f\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 62,
+    "start": 227.04,
+    "end": 229.44,
+    "original_text": "You know, are all these sort of inventions",
+    "translations": {
+      "en": "You know, are all these sort of inventions",
+      "ta": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bc1\u0bae\u0bcd, \u0b87\u0bb5\u0bc8 \u0b85\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0b92\u0bb0\u0bc1 \u0bb5\u0b95\u0bc8\u0baf\u0bbe\u0ba9 \u0b95\u0ba3\u0bcd\u0b9f\u0bc1\u0baa\u0bbf\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 63,
+    "start": 229.44,
+    "end": 231.48,
+    "original_text": "that the mother of Borden?",
+    "translations": {
+      "en": "that the mother of Borden?",
+      "ta": "\u0baa\u0bcb\u0bb0\u0bcd\u0b9f\u0ba9\u0bbf\u0ba9\u0bcd \u0ba4\u0bbe\u0baf\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 64,
+    "start": 231.48,
+    "end": 234.36,
+    "original_text": "But in this world of constant stimulation,",
+    "translations": {
+      "en": "But in this world of constant stimulation,",
+      "ta": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bbe\u0ba9 \u0ba4\u0bc2\u0ba3\u0bcd\u0b9f\u0bc1\u0ba4\u0bb2\u0bbf\u0ba9\u0bcd \u0b87\u0ba8\u0bcd\u0ba4 \u0b89\u0bb2\u0b95\u0bbf\u0bb2\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 65,
+    "start": 234.36,
+    "end": 237.24,
+    "original_text": "we're switching offers.",
+    "translations": {
+      "en": "we're switching offers.",
+      "ta": "\u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bb2\u0bc1\u0b95\u0bc8\u0b95\u0bb3\u0bc8 \u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bbf\u0bb1\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 66,
+    "start": 234.0,
+    "end": 235.6,
+    "original_text": "harder than it's ever been.",
+    "translations": {
+      "en": "harder than it's ever been.",
+      "ta": "\u0b8e\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1\u0bae\u0bcd \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0ba4\u0bc8 \u0bb5\u0bbf\u0b9f \u0b95\u0b9f\u0bbf\u0ba9\u0bae\u0bbe\u0ba9\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 67,
+    "start": 235.6,
+    "end": 239.04,
+    "original_text": "That's why we're constantly swiping and scrolling and looking for the next big thing,",
+    "translations": {
+      "en": "That's why we're constantly swiping and scrolling and looking for the next big thing,",
+      "ta": "\u0b85\u0ba4\u0ba9\u0bbe\u0bb2\u0bcd\u0ba4\u0bbe\u0ba9\u0bcd \u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb8\u0bcd\u0bb5\u0bc8\u0baa\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0bb8\u0bcd\u0b95\u0bcd\u0bb0\u0bcb\u0bb2\u0bbf\u0b99\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0b85\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0baa\u0bc6\u0bb0\u0bbf\u0baf \u0bb5\u0bbf\u0bb7\u0baf\u0ba4\u0bcd\u0ba4\u0bc8\u0ba4\u0bcd \u0ba4\u0bc7\u0b9f\u0bc1\u0b95\u0bbf\u0bb1\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 68,
+    "start": 239.04,
+    "end": 241.92,
+    "original_text": "the new thing and we get bored of things very quickly.",
+    "translations": {
+      "en": "the new thing and we get bored of things very quickly.",
+      "ta": "\u0baa\u0bc1\u0ba4\u0bbf\u0baf \u0bb5\u0bbf\u0bb7\u0baf\u0bae\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0ba8\u0bbe\u0bae\u0bcd \u0bb5\u0bbf\u0bb7\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0bae\u0bbf\u0b95 \u0bb5\u0bbf\u0bb0\u0bc8\u0bb5\u0bbe\u0b95 \u0b9a\u0bb2\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1\u0bb5\u0bbf\u0b9f\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 69,
+    "start": 241.92,
+    "end": 246.56,
+    "original_text": "So it's a kind of paradox to get rid of this unpleasant state of boredom is actually to allow",
+    "translations": {
+      "en": "So it's a kind of paradox to get rid of this unpleasant state of boredom is actually to allow",
+      "ta": "\u0b8e\u0ba9\u0bb5\u0bc7 \u0b87\u0ba8\u0bcd\u0ba4 \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0b95\u0bbe\u0ba4 \u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bbf\u0bb2\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb5\u0bbf\u0b9f\u0bc1\u0baa\u0b9f\u0bc1\u0bb5\u0ba4\u0bc1 \u0b92\u0bb0\u0bc1 \u0bb5\u0b95\u0bc8\u0baf\u0bbe\u0ba9 \u0bae\u0bc1\u0bb0\u0ba3\u0bcd\u0baa\u0bbe\u0b9f\u0bbe\u0ba9 \u0b9a\u0bb2\u0bbf\u0baa\u0bcd\u0baa\u0bc1 \u0b89\u0ba3\u0bcd\u0bae\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b85\u0ba9\u0bc1\u0bae\u0ba4\u0bbf\u0b95\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 70,
+    "start": 246.56,
+    "end": 247.6,
+    "original_text": "more boredom into your life.",
+    "translations": {
+      "en": "more boredom into your life.",
+      "ta": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bbe\u0bb4\u0bcd\u0b95\u0bcd\u0b95\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b85\u0ba4\u0bbf\u0b95 \u0b9a\u0bb2\u0bbf\u0baa\u0bcd\u0baa\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 71,
+    "start": 249.76,
+    "end": 255.84,
+    "original_text": "Dr. Man doubts humans would have invented things without the curiosity that comes from being bored.",
+    "translations": {
+      "en": "Dr. Man doubts humans would have invented things without the curiosity that comes from being bored.",
+      "ta": "\u0b9a\u0bb2\u0bbf\u0baa\u0bcd\u0baa\u0bbf\u0ba9\u0bbe\u0bb2\u0bcd \u0bb5\u0bb0\u0bc1\u0bae\u0bcd \u0b86\u0bb0\u0bcd\u0bb5\u0bae\u0bbf\u0bb2\u0bcd\u0bb2\u0bbe\u0bae\u0bb2\u0bcd \u0bae\u0ba9\u0bbf\u0ba4\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bbf\u0bb7\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bc8\u0b95\u0bcd \u0b95\u0ba3\u0bcd\u0b9f\u0bc1\u0baa\u0bbf\u0b9f\u0bbf\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bbe \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0b9f\u0bbe\u0b95\u0bcd\u0b9f\u0bb0\u0bcd \u0bae\u0bc7\u0ba9\u0bcd \u0b9a\u0ba8\u0bcd\u0ba4\u0bc7\u0b95\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 72,
+    "start": 256.48,
+    "end": 261.52,
+    "original_text": "boredom is the mother of invention. An idea based on the famous proverb,",
+    "translations": {
+      "en": "boredom is the mother of invention. An idea based on the famous proverb,",
+      "ta": "\u0b9a\u0bb2\u0bbf\u0baa\u0bcd\u0baa\u0bc1 \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b95\u0ba3\u0bcd\u0b9f\u0bc1\u0baa\u0bbf\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0bbf\u0ba9\u0bcd \u0ba4\u0bbe\u0baf\u0bcd. \u0baa\u0bc1\u0b95\u0bb4\u0bcd\u0baa\u0bc6\u0bb1\u0bcd\u0bb1 \u0baa\u0bb4\u0bae\u0bca\u0bb4\u0bbf\u0baf\u0bbf\u0ba9\u0bcd \u0b85\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b92\u0bb0\u0bc1 \u0baf\u0bcb\u0b9a\u0ba9\u0bc8,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 73,
+    "start": 261.52,
+    "end": 266.15999999999997,
+    "original_text": "necessity is the mother of invention.",
+    "translations": {
+      "en": "necessity is the mother of invention.",
+      "ta": "\u0ba4\u0bc7\u0bb5\u0bc8\u0baf\u0bc7 \u0b95\u0ba3\u0bcd\u0b9f\u0bc1\u0baa\u0bbf\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0bbf\u0ba9\u0bcd \u0ba4\u0bbe\u0baf\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 74,
+    "start": 263.0,
+    "end": 268.88,
+    "original_text": "An idiom meaning that if you really need to do something, you will think of a way of doing it.",
+    "translations": {
+      "en": "An idiom meaning that if you really need to do something, you will think of a way of doing it.",
+      "ta": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b89\u0ba3\u0bcd\u0bae\u0bc8\u0baf\u0bbf\u0bb2\u0bc7\u0baf\u0bc7 \u0b8f\u0ba4\u0bbe\u0bb5\u0ba4\u0bc1 \u0b9a\u0bc6\u0baf\u0bcd\u0baf \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd, \u0b85\u0ba4\u0bc8\u0b9a\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0bb5\u0ba4\u0bb1\u0bcd\u0b95\u0bbe\u0ba9 \u0bb5\u0bb4\u0bbf\u0baf\u0bc8\u0baa\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf \u0baf\u0bcb\u0b9a\u0bbf\u0baa\u0bcd\u0baa\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b92\u0bb0\u0bc1 \u0baa\u0bb4\u0bae\u0bca\u0bb4\u0bbf."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 75,
+    "start": 268.88,
+    "end": 274.2,
+    "original_text": "Instead of fearing boredom, we can open up to its benefits by switching off.",
+    "translations": {
+      "en": "Instead of fearing boredom, we can open up to its benefits by switching off.",
+      "ta": "\u0b9a\u0bb2\u0bbf\u0baa\u0bcd\u0baa\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0baa\u0bcd \u0baa\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bb5\u0ba4\u0bb1\u0bcd\u0b95\u0bc1\u0baa\u0bcd \u0baa\u0ba4\u0bbf\u0bb2\u0bbe\u0b95, \u0b85\u0ba3\u0bc8\u0baa\u0bcd\u0baa\u0ba4\u0ba9\u0bcd \u0bae\u0bc2\u0bb2\u0bae\u0bcd \u0b85\u0ba4\u0ba9\u0bcd \u0ba8\u0ba9\u0bcd\u0bae\u0bc8\u0b95\u0bb3\u0bc8\u0ba4\u0bcd \u0ba4\u0bbf\u0bb1\u0b95\u0bcd\u0b95\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 76,
+    "start": 274.2,
+    "end": 280.6,
+    "original_text": "Stopping, worrying, or thinking about something and relaxing, slowing down helps too.",
+    "translations": {
+      "en": "Stopping, worrying, or thinking about something and relaxing, slowing down helps too.",
+      "ta": "\u0b8e\u0ba4\u0bc8\u0baf\u0bbe\u0bb5\u0ba4\u0bc1 \u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bb5\u0ba4\u0bc1, \u0b95\u0bb5\u0bb2\u0bc8\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bb5\u0ba4\u0bc1 \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b8e\u0ba4\u0bc8\u0baf\u0bbe\u0bb5\u0ba4\u0bc1 \u0baf\u0bcb\u0b9a\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1 \u0b93\u0baf\u0bcd\u0bb5\u0bc6\u0b9f\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bc1, \u0bb5\u0bc7\u0b95\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bcd \u0b95\u0bc1\u0bb1\u0bc8\u0baa\u0bcd\u0baa\u0ba4\u0bc1\u0bae\u0bcd \u0b89\u0ba4\u0bb5\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 77,
+    "start": 280.6,
+    "end": 284.12,
+    "original_text": "Something we can definitely learn from our animal cousins.",
+    "translations": {
+      "en": "Something we can definitely learn from our animal cousins.",
+      "ta": "\u0ba8\u0bae\u0bcd \u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bc1 \u0b89\u0bb1\u0bb5\u0bbf\u0ba9\u0bb0\u0bcd\u0b95\u0bb3\u0bbf\u0b9f\u0bae\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0ba8\u0bbe\u0bae\u0bcd \u0ba8\u0bbf\u0b9a\u0bcd\u0b9a\u0baf\u0bae\u0bbe\u0b95 \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0bb3\u0b95\u0bcd\u0b95\u0bc2\u0b9f\u0bbf\u0baf \u0b92\u0ba9\u0bcd\u0bb1\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 78,
+    "start": 284.12,
+    "end": 287.88,
+    "original_text": "I think now is a good time to reveal the answer to my question.",
+    "translations": {
+      "en": "I think now is a good time to reveal the answer to my question.",
+      "ta": "\u0b8e\u0ba9\u0ba4\u0bc1 \u0b95\u0bc7\u0bb3\u0bcd\u0bb5\u0bbf\u0b95\u0bcd\u0b95\u0bbe\u0ba9 \u0baa\u0ba4\u0bbf\u0bb2\u0bc8 \u0bb5\u0bc6\u0bb3\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0b87\u0ba4\u0bc1 \u0b92\u0bb0\u0bc1 \u0ba8\u0bb2\u0bcd\u0bb2 \u0ba8\u0bc7\u0bb0\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba8\u0bbf\u0ba9\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 79,
+    "start": 287.88,
+    "end": 289.56,
+    "original_text": "Since we have nothing else to do.",
+    "translations": {
+      "en": "Since we have nothing else to do.",
+      "ta": "\u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0bb5\u0bc7\u0bb1\u0bc1 \u0b8e\u0ba4\u0bc1\u0bb5\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bbe\u0ba4\u0ba4\u0bbe\u0bb2\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 80,
+    "start": 289.56,
+    "end": 293.16,
+    "original_text": "You ask me to name the world's slowest animal, and I guess.",
+    "translations": {
+      "en": "You ask me to name the world's slowest animal, and I guess.",
+      "ta": "\u0b89\u0bb2\u0b95\u0bbf\u0ba9\u0bcd \u0bae\u0bbf\u0b95 \u0bae\u0bc6\u0ba4\u0bc1\u0bb5\u0bbe\u0ba9 \u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bbf\u0ba9\u0bcd \u0baa\u0bc6\u0baf\u0bb0\u0bc8\u0b9a\u0bcd \u0b9a\u0bca\u0bb2\u0bcd\u0bb2 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9\u0bbf\u0b9f\u0bae\u0bcd \u0b95\u0bc7\u0b9f\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd, \u0ba8\u0bbe\u0ba9\u0bcd \u0baf\u0bc2\u0b95\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 81,
+    "start": 293.0,
+    "end": 296.28,
+    "original_text": "It was the three-toed sloth, was I right.",
+    "translations": {
+      "en": "It was the three-toed sloth, was I right.",
+      "ta": "\u0b85\u0ba4\u0bc1 \u0bae\u0bc2\u0ba9\u0bcd\u0bb1\u0bc1 \u0b95\u0bbe\u0bb2\u0bcd \u0b9a\u0bcb\u0bae\u0bcd\u0baa\u0bb2\u0bcd, \u0ba8\u0bbe\u0ba9\u0bcd \u0b9a\u0bca\u0bb2\u0bcd\u0bb5\u0ba4\u0bc1 \u0b9a\u0bb0\u0bbf\u0ba4\u0bbe\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 82,
+    "start": 296.28,
+    "end": 298.68,
+    "original_text": "That was the correct answer!",
+    "translations": {
+      "en": "That was the correct answer!",
+      "ta": "\u0b85\u0ba4\u0bc1\u0ba4\u0bbe\u0ba9\u0bcd \u0b9a\u0bb0\u0bbf\u0baf\u0bbe\u0ba9 \u0bb5\u0bbf\u0b9f\u0bc8!"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 83,
+    "start": 298.68,
+    "end": 308.04,
+    "original_text": "With a top speed of 30cm per minute, three-toed sloths move so slowly that algae grows on their",
+    "translations": {
+      "en": "With a top speed of 30cm per minute, three-toed sloths move so slowly that algae grows on their",
+      "ta": "\u0ba8\u0bbf\u0bae\u0bbf\u0b9f\u0ba4\u0bcd\u0ba4\u0bbf\u0bb1\u0bcd\u0b95\u0bc1 30 \u0b9a\u0bc6\u0bae\u0bc0 \u0bb5\u0bc7\u0b95\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd, \u0bae\u0bc2\u0ba9\u0bcd\u0bb1\u0bc1 \u0b95\u0bbe\u0bb2\u0bcd \u0b9a\u0bcb\u0bae\u0bcd\u0baa\u0bb2\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0bbf\u0b95 \u0bae\u0bc6\u0ba4\u0bc1\u0bb5\u0bbe\u0b95 \u0ba8\u0b95\u0bb0\u0bcd\u0b95\u0bbf\u0ba9\u0bcd\u0bb1\u0ba9, \u0b85\u0ba4\u0ba9\u0bbe\u0bb2\u0bcd \u0b85\u0bb5\u0bb1\u0bcd\u0bb1\u0bbf\u0ba9\u0bcd \u0bae\u0bc0\u0ba4\u0bc1 \u0baa\u0bbe\u0b9a\u0bbf\u0b95\u0bb3\u0bcd \u0bb5\u0bb3\u0bb0\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 84,
+    "start": 308.04,
+    "end": 309.04,
+    "original_text": "coats.",
+    "translations": {
+      "en": "coats.",
+      "ta": "\u0baa\u0bc2\u0b9a\u0bcd\u0b9a\u0bc1\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 85,
+    "start": 309.04,
+    "end": 314.52,
+    "original_text": "Okay, let's recap the vocabulary we've learned from this program, starting with the phrase,",
+    "translations": {
+      "en": "Okay, let's recap the vocabulary we've learned from this program, starting with the phrase,",
+      "ta": "\u0b9a\u0bb0\u0bbf, \u0b87\u0ba8\u0bcd\u0ba4 \u0ba4\u0bbf\u0b9f\u0bcd\u0b9f\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0ba8\u0bbe\u0bae\u0bcd \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0ba3\u0bcd\u0b9f \u0b9a\u0bca\u0bb1\u0bcd\u0b95\u0bb3\u0b9e\u0bcd\u0b9a\u0bbf\u0baf\u0ba4\u0bcd\u0ba4\u0bc8 \u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0baa\u0bcd\u0baa\u0bcb\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 86,
+    "start": 314.52,
+    "end": 318.76,
+    "original_text": "kicking back, to stop doing things and relax completely.",
+    "translations": {
+      "en": "kicking back, to stop doing things and relax completely.",
+      "ta": "\u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b89\u0ba4\u0bc8\u0ba4\u0bcd\u0ba4\u0bb2\u0bcd, \u0bb5\u0bbf\u0bb7\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bc8\u0b9a\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0bb5\u0ba4\u0bc8 \u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bbf\u0bb5\u0bbf\u0b9f\u0bcd\u0b9f\u0bc1 \u0bae\u0bc1\u0bb4\u0bc1\u0bae\u0bc8\u0baf\u0bbe\u0b95 \u0b93\u0baf\u0bcd\u0bb5\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 87,
+    "start": 318.76,
+    "end": 322.76,
+    "original_text": "The adjective industrious means hardworking.",
+    "translations": {
+      "en": "The adjective industrious means hardworking.",
+      "ta": "\u0b89\u0bb4\u0bc8\u0baa\u0bcd\u0baa\u0bbe\u0bb3\u0bbf \u0b8e\u0ba9\u0bcd\u0bb1 \u0baa\u0bc6\u0baf\u0bb0\u0b9f\u0bc8 \u0b95\u0b9f\u0bbf\u0ba9 \u0b89\u0bb4\u0bc8\u0baa\u0bcd\u0baa\u0bc8\u0b95\u0bcd \u0b95\u0bc1\u0bb1\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 88,
+    "start": 322.0,
+    "end": 327.68,
+    "original_text": "A colony is the name given to a group of certain animals, including ants and some seabeds.",
+    "translations": {
+      "en": "A colony is the name given to a group of certain animals, including ants and some seabeds.",
+      "ta": "\u0b95\u0bbe\u0bb2\u0ba9\u0bbf \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b8e\u0bb1\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b9a\u0bbf\u0bb2 \u0b95\u0b9f\u0bb1\u0bcd\u0baa\u0bb0\u0baa\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bcd \u0b89\u0b9f\u0bcd\u0baa\u0b9f \u0b9a\u0bbf\u0bb2 \u0bb5\u0bbf\u0bb2\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b95\u0bc1\u0bb4\u0bc1\u0bb5\u0bbf\u0bb1\u0bcd\u0b95\u0bc1 \u0bb5\u0bb4\u0b99\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd \u0baa\u0bc6\u0baf\u0bb0\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 89,
+    "start": 328.8,
+    "end": 334.08,
+    "original_text": "Someone who is productive is able to produce a lot for the amount of resources they use.",
+    "translations": {
+      "en": "Someone who is productive is able to produce a lot for the amount of resources they use.",
+      "ta": "\u0b89\u0bb1\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0bbf\u0ba4\u0bcd\u0ba4\u0bbf\u0bb1\u0ba9\u0bcd \u0b95\u0bca\u0ba3\u0bcd\u0b9f \u0b92\u0bb0\u0bc1\u0bb5\u0bb0\u0bcd \u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0bb5\u0bb3\u0b99\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b85\u0bb3\u0bb5\u0bbf\u0bb1\u0bcd\u0b95\u0bc1 \u0ba8\u0bbf\u0bb1\u0bc8\u0baf \u0b89\u0bb1\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0bbf \u0b9a\u0bc6\u0baf\u0bcd\u0baf \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 90,
+    "start": 335.12,
+    "end": 340.72,
+    "original_text": "The proverb, necessity is the mother of invention, means that if you really need to do something,",
+    "translations": {
+      "en": "The proverb, necessity is the mother of invention, means that if you really need to do something,",
+      "ta": "\u0ba4\u0bc7\u0bb5\u0bc8 \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b95\u0ba3\u0bcd\u0b9f\u0bc1\u0baa\u0bbf\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0bbf\u0ba9\u0bcd \u0ba4\u0bbe\u0baf\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1 \u0baa\u0bb4\u0bae\u0bca\u0bb4\u0bbf\u0baf\u0bbf\u0ba9\u0bcd \u0b85\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bae\u0bcd, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b89\u0ba3\u0bcd\u0bae\u0bc8\u0baf\u0bbf\u0bb2\u0bc7\u0baf\u0bc7 \u0b8f\u0ba4\u0bbe\u0bb5\u0ba4\u0bc1 \u0b9a\u0bc6\u0baf\u0bcd\u0baf \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 91,
+    "start": 340.72,
+    "end": 346.72,
+    "original_text": "you will think of a way of doing it. And finally, to switch off means to stop worrying or thinking about",
+    "translations": {
+      "en": "you will think of a way of doing it. And finally, to switch off means to stop worrying or thinking about",
+      "ta": "\u0b85\u0ba4\u0bc8\u0b9a\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0bb5\u0ba4\u0bb1\u0bcd\u0b95\u0bbe\u0ba9 \u0bb5\u0bb4\u0bbf\u0baf\u0bc8 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baf\u0bcb\u0b9a\u0bbf\u0baa\u0bcd\u0baa\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd. \u0b87\u0bb1\u0bc1\u0ba4\u0bbf\u0baf\u0bbe\u0b95, \u0bb8\u0bcd\u0bb5\u0bbf\u0b9f\u0bcd\u0b9a\u0bcd \u0b86\u0b83\u0baa\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd \u0b95\u0bb5\u0bb2\u0bc8\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bb5\u0ba4\u0bc8 \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b9a\u0bbf\u0ba8\u0bcd\u0ba4\u0bbf\u0baa\u0bcd\u0baa\u0ba4\u0bc8 \u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 92,
+    "start": 346.72,
+    "end": 352.4,
+    "original_text": "something and relax. Once again, our six minutes are up in my...",
+    "translations": {
+      "en": "something and relax. Once again, our six minutes are up in my...",
+      "ta": "\u0b8f\u0ba4\u0bbe\u0bb5\u0ba4\u0bc1 \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b93\u0baf\u0bcd\u0bb5\u0bc6\u0b9f\u0bc1\u0b95\u0bcd\u0b95. \u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd, \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b86\u0bb1\u0bc1 \u0ba8\u0bbf\u0bae\u0bbf\u0b9f\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd..."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 93,
+    "start": 351.0,
+    "end": 358.0,
+    "original_text": "time to sit down, close your eyes and just do nothing. Goodbye for now. Bye!",
+    "translations": {
+      "en": "time to sit down, close your eyes and just do nothing. Goodbye for now. Bye!",
+      "ta": "\u0b89\u0b9f\u0bcd\u0b95\u0bbe\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bc1, \u0b95\u0ba3\u0bcd\u0b95\u0bb3\u0bc8 \u0bae\u0bc2\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bc1 \u0b8e\u0ba4\u0bc1\u0bb5\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bbe\u0bae\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95 \u0ba8\u0bc7\u0bb0\u0bae\u0bcd. \u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc8\u0b95\u0bcd\u0b95\u0bc1 \u0bb5\u0bbf\u0b9f\u0bc8\u0baa\u0bc6\u0bb1\u0bc1\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd. \u0bb5\u0bbf\u0b9f\u0bc8\u0baa\u0bc6\u0bb1\u0bc1\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd!"
+    },
+    "embeddings": {}
+  }
+]

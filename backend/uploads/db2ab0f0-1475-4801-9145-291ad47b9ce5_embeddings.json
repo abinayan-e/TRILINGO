@@ -1,0 +1,959 @@
+[
+  {
+    "segment_index": 0,
+    "start": 0.0,
+    "end": 3.0,
+    "original_text": "Hi everyone and welcome to your college video.",
+    "translations": {
+      "en": "Hi everyone and welcome to your college video.",
+      "ta": "\u0b85\u0ba9\u0bc8\u0bb5\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0bb5\u0ba3\u0b95\u0bcd\u0b95\u0bae\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bb2\u0bcd\u0bb2\u0bc2\u0bb0\u0bbf \u0bb5\u0bc0\u0b9f\u0bbf\u0baf\u0bcb\u0bb5\u0bbf\u0bb1\u0bcd\u0b95\u0bc1 \u0bb5\u0bb0\u0bb5\u0bc7\u0bb1\u0bcd\u0b95\u0bbf\u0bb1\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 1,
+    "start": 3.0,
+    "end": 6.0,
+    "original_text": "We will talk about cloud computing.",
+    "translations": {
+      "en": "We will talk about cloud computing.",
+      "ta": "\u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b99\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf \u0baa\u0bc7\u0b9a\u0bc1\u0bb5\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 2,
+    "start": 6.0,
+    "end": 8.0,
+    "original_text": "If you use G.I.M.I.G.I.",
+    "translations": {
+      "en": "If you use G.I.M.I.G.I.",
+      "ta": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd G.I.M.I.G.I \u0b90\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bbf\u0ba9\u0bbe\u0bb2\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 3,
+    "start": 8.0,
+    "end": 12.0,
+    "original_text": "Google Photos use Microsoft One Drive.",
+    "translations": {
+      "en": "Google Photos use Microsoft One Drive.",
+      "ta": "Google \u0baa\u0bc1\u0b95\u0bc8\u0baa\u0bcd\u0baa\u0b9f\u0b99\u0bcd\u0b95\u0bb3\u0bcd Microsoft One Drive\u0bb5\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bbf\u0ba9\u0bcd\u0bb1\u0ba9."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 4,
+    "start": 12.0,
+    "end": 15.0,
+    "original_text": "If you are watching the next lecture of Prime Video,",
+    "translations": {
+      "en": "If you are watching the next lecture of Prime Video,",
+      "ta": "\u0baa\u0bbf\u0bb0\u0bc8\u0bae\u0bcd \u0bb5\u0bc0\u0b9f\u0bbf\u0baf\u0bcb\u0bb5\u0bbf\u0ba9\u0bcd \u0b85\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0bb5\u0bbf\u0bb0\u0bbf\u0bb5\u0bc1\u0bb0\u0bc8\u0baf\u0bc8 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 5,
+    "start": 15.0,
+    "end": 18.0,
+    "original_text": "then you have studied cloud computing.",
+    "translations": {
+      "en": "then you have studied cloud computing.",
+      "ta": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b99\u0bcd \u0baa\u0b9f\u0bbf\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 6,
+    "start": 18.0,
+    "end": 21.0,
+    "original_text": "Because all these services are cloud computing based.",
+    "translations": {
+      "en": "Because all these services are cloud computing based.",
+      "ta": "\u0b8f\u0ba9\u0bc6\u0ba9\u0bbf\u0bb2\u0bcd \u0b87\u0ba8\u0bcd\u0ba4 \u0b9a\u0bc7\u0bb5\u0bc8\u0b95\u0bb3\u0bcd \u0b85\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b99\u0bcd \u0b85\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bc8\u0baf\u0bbf\u0bb2\u0bbe\u0ba9\u0bb5\u0bc8."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 7,
+    "start": 21.0,
+    "end": 23.0,
+    "original_text": "Now, cloud computing is about it.",
+    "translations": {
+      "en": "Now, cloud computing is about it.",
+      "ta": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1, \u200b\u200b\u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b99\u0bcd \u0b85\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf\u0baf\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 8,
+    "start": 23.0,
+    "end": 27.0,
+    "original_text": "So, it is providing on demand services over the internet.",
+    "translations": {
+      "en": "So, it is providing on demand services over the internet.",
+      "ta": "\u0b8e\u0ba9\u0bb5\u0bc7, \u0b87\u0ba4\u0bc1 \u0b87\u0ba3\u0bc8\u0baf\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0ba4\u0bc7\u0bb5\u0bc8\u0b95\u0bcd\u0b95\u0bc7\u0bb1\u0bcd\u0baa \u0b9a\u0bc7\u0bb5\u0bc8\u0b95\u0bb3\u0bc8 \u0bb5\u0bb4\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 9,
+    "start": 27.0,
+    "end": 29.0,
+    "original_text": "And you are on demand services.",
+    "translations": {
+      "en": "And you are on demand services.",
+      "ta": "\u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bc7\u0bb5\u0bc8 \u0b9a\u0bc7\u0bb5\u0bc8\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 10,
+    "start": 29.0,
+    "end": 31.0,
+    "original_text": "So, internet is about to be done.",
+    "translations": {
+      "en": "So, internet is about to be done.",
+      "ta": "\u0b8e\u0ba9\u0bb5\u0bc7, internet \u0b85\u0bae\u0bc8\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f \u0b89\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 11,
+    "start": 29.0,
+    "end": 31.56,
+    "original_text": "Provide katahi cloud computing services",
+    "translations": {
+      "en": "Provide katahi cloud computing services",
+      "ta": "\u0b95\u0ba4\u0bbe\u0bb9\u0bbf \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b99\u0bcd \u0b9a\u0bc7\u0bb5\u0bc8\u0b95\u0bb3\u0bc8 \u0bb5\u0bb4\u0b99\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 12,
+    "start": 31.56,
+    "end": 33.24,
+    "original_text": "Assam Harshami Subji",
+    "translations": {
+      "en": "Assam Harshami Subji",
+      "ta": "\u0b85\u0b9a\u0bbe\u0bae\u0bcd \u0bb9\u0bb0\u0bcd\u0bb7\u0bbe\u0bae\u0bbf \u0b9a\u0baa\u0bcd\u0b9c\u0bbf"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 13,
+    "start": 33.24,
+    "end": 37.519999999999996,
+    "original_text": "So, Mahan lepeng ki you ne'na koi business shuru ki yaa hai yaa for koi start up shuru ki yaa hai",
+    "translations": {
+      "en": "So, Mahan lepeng ki you ne'na koi business shuru ki yaa hai yaa for koi start up shuru ki yaa hai",
+      "ta": "\u0b8e\u0ba9\u0bb5\u0bc7, \u0baa\u0bc6\u0bb0\u0bbf\u0baf \u0baa\u0bbe\u0b9f\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9\u0bb5\u0bc6\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8f\u0ba4\u0bc7\u0ba9\u0bc1\u0bae\u0bcd \u0b92\u0bb0\u0bc1 \u0ba4\u0bca\u0bb4\u0bbf\u0bb2\u0bc8\u0ba4\u0bcd \u0ba4\u0bca\u0b9f\u0b99\u0bcd\u0b95\u0bbf\u0baf\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd, \u0b87\u0ba4\u0bc1 \u0b8e\u0ba8\u0bcd\u0ba4 \u0ba4\u0bca\u0b9f\u0b95\u0bcd\u0b95\u0ba4\u0bcd\u0ba4\u0bbf\u0bb1\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0b86\u0b95\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 14,
+    "start": 37.519999999999996,
+    "end": 40.14,
+    "original_text": "Pale ki you tata shuru ad me'a shuru ad me'a shuru kar te te'i",
+    "translations": {
+      "en": "Pale ki you tata shuru ad me'a shuru ad me'a shuru kar te te'i",
+      "ta": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bc1 \u0b95\u0bb1\u0bcd\u0baa\u0bbf\u0b95\u0bcd\u0b95 \u0b86\u0bb0\u0bae\u0bcd\u0baa\u0bbf\u0ba4\u0bcd\u0ba4\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd, \u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bc1 \u0b95\u0bb1\u0bcd\u0baa\u0bbf\u0b95\u0bcd\u0b95 \u0b86\u0bb0\u0bae\u0bcd\u0baa\u0bbf\u0ba4\u0bcd\u0ba4\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0b9a\u0bca\u0ba9\u0bcd\u0ba9\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 15,
+    "start": 40.14,
+    "end": 43.04,
+    "original_text": "And you koi paase computer system nage which par apap ni sari faizu",
+    "translations": {
+      "en": "And you koi paase computer system nage which par apap ni sari faizu",
+      "ta": "\u0b85\u0ba9\u0bcd\u0b9f\u0bcd \u0baf\u0bc2 \u0b95\u0bcb\u0baf\u0bcd \u0baa\u0bbe\u0bb8\u0bc7 \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bb0\u0bcd \u0b9a\u0bbf\u0bb8\u0bcd\u0b9f\u0bae\u0bcd \u0ba8\u0bbe\u0b95\u0bc7 \u0b8e\u0ba8\u0bcd\u0ba4 \u0baa\u0bbe\u0bb0\u0bcd \u0b85\u0baa\u0bcd\u0baa\u0bbe\u0baa\u0bcd \u0ba8\u0bbf \u0b9a\u0bbe\u0bb0\u0bbf \u0b83\u0baa\u0bc8\u0b9a\u0bc1"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 16,
+    "start": 43.04,
+    "end": 44.44,
+    "original_text": "who store kar arayem",
+    "translations": {
+      "en": "who store kar arayem",
+      "ta": "\u0baf\u0bbe\u0bb0\u0bcd \u0b9a\u0bc7\u0bae\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1 \u0bb5\u0bc8\u0baa\u0bcd\u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd kar arayem"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 17,
+    "start": 44.44,
+    "end": 49.42,
+    "original_text": "But at one point ke baad ap ki company me'a baad saareem ploy zaayenge maan le te sao em ploy zaayenge",
+    "translations": {
+      "en": "But at one point ke baad ap ki company me'a baad saareem ploy zaayenge maan le te sao em ploy zaayenge",
+      "ta": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0b92\u0bb0\u0bc1 \u0b95\u0b9f\u0bcd\u0b9f\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0ba8\u0bbe\u0ba9\u0bcd \u0ba8\u0bbf\u0b9a\u0bcd\u0b9a\u0baf\u0bae\u0bbe\u0b95 \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba8\u0bbf\u0bb1\u0bc1\u0bb5\u0ba9\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0bb5\u0bc7\u0bb2\u0bc8\u0b95\u0bcd\u0b95\u0bc1 \u0b85\u0bae\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bc1\u0bb5\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 18,
+    "start": 49.42,
+    "end": 53.92,
+    "original_text": "Now, on sab ka mi data store kar arane ki ne yaa top external hardware kar idingi",
+    "translations": {
+      "en": "Now, on sab ka mi data store kar arane ki ne yaa top external hardware kar idingi",
+      "ta": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1, \u200b\u200b\u200b\u200b\u0b8e\u0bb2\u0bcd\u0bb2\u0bbe\u0bb5\u0bb1\u0bcd\u0bb1\u0bbf\u0bb2\u0bc1\u0bae\u0bcd \u0bb5\u0bc6\u0bb3\u0bbf\u0baa\u0bcd\u0baa\u0bc1\u0bb1 \u0bb5\u0ba9\u0bcd\u0baa\u0bca\u0bb0\u0bc1\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bbf \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bb0\u0bb5\u0bc8\u0b9a\u0bcd \u0b9a\u0bc7\u0bae\u0bbf\u0b95\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 19,
+    "start": 53.92,
+    "end": 57.980000000000004,
+    "original_text": "App SSD zhad drives kar idingi yaa for app dosyere systems lekar arayenge",
+    "translations": {
+      "en": "App SSD zhad drives kar idingi yaa for app dosyere systems lekar arayenge",
+      "ta": "\u0b86\u0baa\u0bcd\u0bb8\u0bcd \u0b8e\u0bb8\u0bcd\u0b8e\u0bb8\u0bcd\u0b9f\u0bbf \u0b9f\u0bbf\u0bb0\u0bc8\u0bb5\u0bcd\u0b95\u0bb3\u0bc8 \u0b86\u0baa\u0bcd \u0baa\u0bc8\u0bb2\u0bcd \u0b9a\u0bbf\u0bb8\u0bcd\u0b9f\u0bae\u0bcd \u0bae\u0bc7\u0ba9\u0bc7\u0b9c\u0bb0\u0bcd \u0bae\u0bc2\u0bb2\u0bae\u0bcd \u0b85\u0b9f\u0bc8\u0baf\u0bbe\u0bb3\u0bae\u0bcd \u0b95\u0bbe\u0ba3 \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 20,
+    "start": 57.980000000000004,
+    "end": 59.22,
+    "original_text": "Or computer bit heart ..",
+    "translations": {
+      "en": "Or computer bit heart ..",
+      "ta": "\u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b95\u0ba3\u0bbf\u0ba9\u0bbf \u0b87\u0ba4\u0baf\u0ba4\u0bcd\u0ba4\u0bc8 \u0b95\u0b9f\u0bbf\u0ba4\u0bcd\u0ba4\u0ba4\u0bc1.."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 21,
+    "start": 58.0,
+    "end": 60.56,
+    "original_text": "\u0632itt caTake Prajshiage Planet",
+    "translations": {
+      "en": "\u0632itt caTake Prajshiage Planet",
+      "ta": "\u0632itt caTake Prajshiage Planet"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 22,
+    "start": 60.56,
+    "end": 62.980000000000004,
+    "original_text": "Both usu Dav Salars",
+    "translations": {
+      "en": "Both usu Dav Salars",
+      "ta": "\u0b87\u0bb0\u0ba3\u0bcd\u0b9f\u0bc1 \u0b89\u0b9a\u0bc1 \u0b9f\u0bbe\u0bb5\u0bcd \u0b9a\u0bb2\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bc1\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 23,
+    "start": 62.980000000000004,
+    "end": 85.6,
+    "original_text": "Mov",
+    "translations": {
+      "en": "Mov",
+      "ta": "\u0b87\u0baf\u0b95\u0bcd\u0b95\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 24,
+    "start": 87.0,
+    "end": 89.38,
+    "original_text": "Mansoviar Garaakify herself asi kori service huti",
+    "translations": {
+      "en": "Mansoviar Garaakify herself asi kori service huti",
+      "ta": "\u0bae\u0ba9\u0bcd\u0b9a\u0bcb\u0bb5\u0bbf\u0baf\u0bb0\u0bcd \u0b95\u0bb0\u0bbe\u0b95\u0bcd\u0b95\u0bbf\u0b83\u0baa\u0bbf\u0baf\u0bc7 \u0b9a\u0bc7\u0bb5\u0bc8\u0baa\u0bcd \u0baa\u0bc6\u0baf\u0bb0\u0bc8\u0b9a\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bbe\u0bb0\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 25,
+    "start": 89.38,
+    "end": 93.9,
+    "original_text": "Garaakify herself asi koi saerwa 24\u044b\u0439",
+    "translations": {
+      "en": "Garaakify herself asi koi saerwa 24\u044b\u0439",
+      "ta": "\u0ba4\u0ba9\u0bcd\u0ba9\u0bc8 Garaakify \u0b85\u0ba4\u0ba9\u0bbe\u0bb2\u0bcd \u0b8e\u0ba8\u0bcd\u0ba4 saerwa 24\u044b\u0439"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 26,
+    "start": 93.9,
+    "end": 95.94,
+    "original_text": "Genyaathaya\u00e4llisksirari on her sister is out of her scheme",
+    "translations": {
+      "en": "Genyaathaya\u00e4llisksirari on her sister is out of her scheme",
+      "ta": "\u0b85\u0bb5\u0bb3\u0ba4\u0bc1 \u0b9a\u0b95\u0bcb\u0ba4\u0bb0\u0bbf\u0baf\u0bbf\u0ba9\u0bcd \u0bae\u0bc0\u0ba4\u0bbe\u0ba9 Genyaathaya\u00e4llisksirari \u0b85\u0bb5\u0bb3\u0ba4\u0bc1 \u0ba4\u0bbf\u0b9f\u0bcd\u0b9f\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0b87\u0bb2\u0bcd\u0bb2\u0bc8"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 27,
+    "start": 95.94,
+    "end": 97.64,
+    "original_text": "towards her sister woo you again",
+    "translations": {
+      "en": "towards her sister woo you again",
+      "ta": "\u0b85\u0bb5\u0bb3\u0bcd \u0b9a\u0b95\u0bcb\u0ba4\u0bb0\u0bbf\u0baf\u0bc8 \u0ba8\u0bcb\u0b95\u0bcd\u0b95\u0bbf \u0b89\u0ba9\u0bcd\u0ba9\u0bc8 \u0bae\u0bc0\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b95\u0bb5\u0bb0"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 28,
+    "start": 97.64,
+    "end": 99.8,
+    "original_text": "she isarr which asi AP dictionary also goes to your house",
+    "translations": {
+      "en": "she isarr which asi AP dictionary also goes to your house",
+      "ta": "AP \u0b85\u0b95\u0bb0\u0bbe\u0ba4\u0bbf\u0baf\u0bc1\u0bae\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bc0\u0b9f\u0bcd\u0b9f\u0bbf\u0bb1\u0bcd\u0b95\u0bc1 \u0b9a\u0bc6\u0bb2\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 29,
+    "start": 99.8,
+    "end": 101.76,
+    "original_text": "istar ni!]",
+    "translations": {
+      "en": "istar ni!]",
+      "ta": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b87\u0b99\u0bcd\u0b95\u0bc7\u0baf\u0bc7 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd!]"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 30,
+    "start": 101.76,
+    "end": 105.14,
+    "original_text": "al \uc2e0yaarding's inter salah",
+    "translations": {
+      "en": "al \uc2e0yaarding's inter salah",
+      "ta": "\u0b85\u0bb2\u0bcd \u0bb7\u0bbf\u0ba9\u0bcd\u0baf\u0bbe\u0bb0\u0bcd\u0b9f\u0bbf\u0b99\u0bcd\u0b95\u0bbf\u0ba9\u0bcd \u0b87\u0b9f\u0bc8 \u0b9a\u0bb2\u0bbe"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 31,
+    "start": 105.14,
+    "end": 106.66,
+    "original_text": "keetashi Please listen to me",
+    "translations": {
+      "en": "keetashi Please listen to me",
+      "ta": "\u0b95\u0bc0\u0ba4\u0bbe\u0bb7\u0bbf \u0ba8\u0bbe\u0ba9\u0bcd \u0b9a\u0bca\u0bb2\u0bcd\u0bb5\u0ba4\u0bc8\u0b95\u0bcd \u0b95\u0bc7\u0bb3\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 32,
+    "start": 106.66,
+    "end": 111.3,
+    "original_text": "She will give her educational respect",
+    "translations": {
+      "en": "She will give her educational respect",
+      "ta": "\u0b95\u0bb2\u0bcd\u0bb5\u0bbf \u0bae\u0bb0\u0bbf\u0baf\u0bbe\u0ba4\u0bc8 \u0b95\u0bca\u0b9f\u0bc1\u0baa\u0bcd\u0baa\u0bbe\u0bb0\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 33,
+    "start": 111.3,
+    "end": 113.03999999999999,
+    "original_text": "she is aegatsi hubaramenti",
+    "translations": {
+      "en": "she is aegatsi hubaramenti",
+      "ta": "\u0b85\u0bb5\u0bb3\u0bcd \u0b8f\u0b95\u0bbe\u0b9f\u0bcd\u0b9a\u0bbf \u0b85\u0bb0\u0b9a\u0bbe\u0b99\u0bcd\u0b95\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 34,
+    "start": 113.03999999999999,
+    "end": 115.72,
+    "original_text": "An direito to your presence",
+    "translations": {
+      "en": "An direito to your presence",
+      "ta": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b92\u0bb0\u0bc1 \u0b9f\u0bc8\u0bb0\u0bbf\u0b9f\u0bcd\u0b9f\u0bcb"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 35,
+    "start": 115.72,
+    "end": 117.02,
+    "original_text": "Biri who is using his unknown arsea,",
+    "translations": {
+      "en": "Biri who is using his unknown arsea,",
+      "ta": "\u0ba4\u0ba9\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bbe\u0ba4 \u0b86\u0bb0\u0bcd\u0bb8\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0baa\u0bc0\u0bb0\u0bbf,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 36,
+    "start": 117.0,
+    "end": 143.92000000000002,
+    "original_text": "arenareesh Yasmine SA",
+    "translations": {
+      "en": "arenareesh Yasmine SA",
+      "ta": "arenareesh \u0baf\u0bbe\u0bb8\u0bcd\u0bae\u0bbf\u0ba9\u0bcd \u0b8e\u0bb8\u0bcd.\u0b8f"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 37,
+    "start": 143.92000000000002,
+    "end": 146.92000000000002,
+    "original_text": "IVM Cloud, Ali Baba, ya fait Apple just..",
+    "translations": {
+      "en": "IVM Cloud, Ali Baba, ya fait Apple just..",
+      "ta": "\u0b90\u0bb5\u0bbf\u0b8e\u0bae\u0bcd \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd, \u0b85\u0bb2\u0bbf \u0baa\u0bbe\u0baa\u0bbe, \u0b86\u0baa\u0bcd\u0baa\u0bbf\u0bb3\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0ba4\u0bc1..."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 38,
+    "start": 146.0,
+    "end": 147.68,
+    "original_text": "Company is being provided.",
+    "translations": {
+      "en": "Company is being provided.",
+      "ta": "\u0ba8\u0bbf\u0bb1\u0bc1\u0bb5\u0ba9\u0bae\u0bcd \u0bb5\u0bb4\u0b99\u0bcd\u0b95\u0bbf \u0bb5\u0bb0\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 39,
+    "start": 147.68,
+    "end": 151.92,
+    "original_text": "Now cloud computing is held at a time of demand services.",
+    "translations": {
+      "en": "Now cloud computing is held at a time of demand services.",
+      "ta": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b99\u0bcd \u0ba4\u0bc7\u0bb5\u0bc8 \u0b9a\u0bc7\u0bb5\u0bc8\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0ba8\u0bc7\u0bb0\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0ba8\u0b9f\u0ba4\u0bcd\u0ba4\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 40,
+    "start": 151.92,
+    "end": 155.24,
+    "original_text": "Means, whenever you need it, you have got services.",
+    "translations": {
+      "en": "Means, whenever you need it, you have got services.",
+      "ta": "\u0b85\u0ba4\u0bbe\u0bb5\u0ba4\u0bc1, \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bc7\u0bb5\u0bc8\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd \u0baa\u0bcb\u0ba4\u0bc6\u0bb2\u0bcd\u0bb2\u0bbe\u0bae\u0bcd, \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b9a\u0bc7\u0bb5\u0bc8\u0b95\u0bb3\u0bcd \u0b95\u0bbf\u0b9f\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1\u0bb3\u0bcd\u0bb3\u0ba9."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 41,
+    "start": 155.24,
+    "end": 159.24,
+    "original_text": "The second mostly services is as you go model.",
+    "translations": {
+      "en": "The second mostly services is as you go model.",
+      "ta": "\u0b87\u0bb0\u0ba3\u0bcd\u0b9f\u0bbe\u0bb5\u0ba4\u0bc1 \u0baa\u0bc6\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bbe\u0bb2\u0bc1\u0bae\u0bcd \u0b9a\u0bc7\u0bb5\u0bc8\u0b95\u0bb3\u0bcd \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bc6\u0bb2\u0bcd\u0bb2\u0bc1\u0bae\u0bcd \u0bae\u0bbe\u0ba4\u0bbf\u0bb0\u0bbf."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 42,
+    "start": 159.24,
+    "end": 161.6,
+    "original_text": "Meaning, you will have to use the app.",
+    "translations": {
+      "en": "Meaning, you will have to use the app.",
+      "ta": "\u0b85\u0ba4\u0bbe\u0bb5\u0ba4\u0bc1, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 43,
+    "start": 161.6,
+    "end": 165.6,
+    "original_text": "If you are using the app, then you can use the app.",
+    "translations": {
+      "en": "If you are using the app, then you can use the app.",
+      "ta": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 44,
+    "start": 165.6,
+    "end": 168.0,
+    "original_text": "If you are using the app, then you can use it.",
+    "translations": {
+      "en": "If you are using the app, then you can use it.",
+      "ta": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b85\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 45,
+    "start": 168.0,
+    "end": 171.6,
+    "original_text": "With security, maintain and stack these all.",
+    "translations": {
+      "en": "With security, maintain and stack these all.",
+      "ta": "\u0baa\u0bbe\u0ba4\u0bc1\u0b95\u0bbe\u0baa\u0bcd\u0baa\u0bc1\u0b9f\u0ba9\u0bcd, \u0b87\u0bb5\u0bc8 \u0b85\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0baa\u0bb0\u0bbe\u0bae\u0bb0\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1 \u0b85\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bbf \u0bb5\u0bc8\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 46,
+    "start": 171.6,
+    "end": 173.68,
+    "original_text": "Your cloud providers are watching.",
+    "translations": {
+      "en": "Your cloud providers are watching.",
+      "ta": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0bb5\u0bb4\u0b99\u0bcd\u0b95\u0bc1\u0ba8\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 47,
+    "start": 173.68,
+    "end": 177.46,
+    "original_text": "So, I will show you the additional health.",
+    "translations": {
+      "en": "So, I will show you the additional health.",
+      "ta": "\u0b8e\u0ba9\u0bb5\u0bc7, \u0b95\u0bc2\u0b9f\u0bc1\u0ba4\u0bb2\u0bcd \u0b86\u0bb0\u0bcb\u0b95\u0bcd\u0b95\u0bbf\u0baf\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bcd \u0b95\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 48,
+    "start": 175.0,
+    "end": 176.0,
+    "original_text": "So, he comes here.",
+    "translations": {
+      "en": "So, he comes here.",
+      "ta": "\u0b8e\u0ba9\u0bb5\u0bc7, \u0b85\u0bb5\u0bb0\u0bcd \u0b87\u0b99\u0bcd\u0b95\u0bc1 \u0bb5\u0bb0\u0bc1\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 49,
+    "start": 176.0,
+    "end": 181.2,
+    "original_text": "So, today, he has a lot of companies and many startups who have worked in their jobs.",
+    "translations": {
+      "en": "So, today, he has a lot of companies and many startups who have worked in their jobs.",
+      "ta": "\u0b8e\u0ba9\u0bb5\u0bc7, \u0b87\u0ba9\u0bcd\u0bb1\u0bc1, \u0b85\u0bb5\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0ba8\u0bbf\u0bb1\u0bc8\u0baf \u0ba8\u0bbf\u0bb1\u0bc1\u0bb5\u0ba9\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0bae\u0bcd, \u0ba4\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bc7\u0bb2\u0bc8\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0baa\u0ba3\u0bbf\u0baf\u0bbe\u0bb1\u0bcd\u0bb1\u0bbf\u0baf \u0baa\u0bb2 \u0bb8\u0bcd\u0b9f\u0bbe\u0bb0\u0bcd\u0b9f\u0bcd\u0b85\u0baa\u0bcd\u0b95\u0bb3\u0bc1\u0bae\u0bcd \u0b89\u0bb3\u0bcd\u0bb3\u0ba9."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 50,
+    "start": 181.2,
+    "end": 185.24,
+    "original_text": "Chaivo Data Storage Related, Chaivo Computing Related,",
+    "translations": {
+      "en": "Chaivo Data Storage Related, Chaivo Computing Related,",
+      "ta": "Chaivo \u0ba4\u0bb0\u0bb5\u0bc1 \u0b9a\u0bc7\u0bae\u0bbf\u0baa\u0bcd\u0baa\u0b95\u0bae\u0bcd \u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0baa\u0bbe\u0ba9\u0ba4\u0bc1, Chaivo \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b99\u0bcd \u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0baa\u0bbe\u0ba9\u0ba4\u0bc1,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 51,
+    "start": 185.24,
+    "end": 190.04,
+    "original_text": "he has used all the cloud providers over their services.",
+    "translations": {
+      "en": "he has used all the cloud providers over their services.",
+      "ta": "\u0b85\u0bb5\u0bb0\u0bcd \u0b85\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1 \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0bb5\u0bb4\u0b99\u0bcd\u0b95\u0bc1\u0ba8\u0bb0\u0bcd\u0b95\u0bb3\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0b85\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0b9a\u0bc7\u0bb5\u0bc8\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bbf\u0baf\u0bc1\u0bb3\u0bcd\u0bb3\u0bbe\u0bb0\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 52,
+    "start": 190.04,
+    "end": 196.0,
+    "original_text": "If you have a code or a program, then you have to install your system for coding.",
+    "translations": {
+      "en": "If you have a code or a program, then you have to install your system for coding.",
+      "ta": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bbf\u0b9f\u0bae\u0bcd \u0b95\u0bc1\u0bb1\u0bbf\u0baf\u0bc0\u0b9f\u0bc1 \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0ba8\u0bbf\u0bb0\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd, \u0b95\u0bc1\u0bb1\u0bbf\u0baf\u0bc0\u0b9f\u0bcd\u0b9f\u0bc1 \u0bae\u0bc1\u0bb1\u0bc8\u0b95\u0bcd\u0b95\u0bc1 \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0ba3\u0bbf\u0ba9\u0bbf\u0baf\u0bc8 \u0ba8\u0bbf\u0bb1\u0bc1\u0bb5 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 53,
+    "start": 196.0,
+    "end": 198.0,
+    "original_text": "Now, you have to install all these software which you can install,",
+    "translations": {
+      "en": "Now, you have to install all these software which you can install,",
+      "ta": "\u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1, \u200b\u200b\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba8\u0bbf\u0bb1\u0bc1\u0bb5\u0b95\u0bcd\u0b95\u0bc2\u0b9f\u0bbf\u0baf \u0b85\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1 \u0bae\u0bc6\u0ba9\u0bcd\u0baa\u0bca\u0bb0\u0bc1\u0b9f\u0bcd\u0b95\u0bb3\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0ba8\u0bbf\u0bb1\u0bc1\u0bb5 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 54,
+    "start": 198.0,
+    "end": 201.76,
+    "original_text": "their performance will depend on your machine size.",
+    "translations": {
+      "en": "their performance will depend on your machine size.",
+      "ta": "\u0b85\u0bb5\u0bb1\u0bcd\u0bb1\u0bbf\u0ba9\u0bcd \u0b9a\u0bc6\u0baf\u0bb2\u0bcd\u0ba4\u0bbf\u0bb1\u0ba9\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0baf\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0ba4\u0bcd\u0ba4\u0bbf\u0ba9\u0bcd \u0b85\u0bb3\u0bb5\u0bc8\u0baa\u0bcd \u0baa\u0bca\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 55,
+    "start": 201.76,
+    "end": 203.16,
+    "original_text": "What is the process?",
+    "translations": {
+      "en": "What is the process?",
+      "ta": "\u0b9a\u0bc6\u0baf\u0bb2\u0bcd\u0bae\u0bc1\u0bb1\u0bc8 \u0b8e\u0ba9\u0bcd\u0ba9?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 56,
+    "start": 203.16,
+    "end": 205.16,
+    "original_text": "But, let us know in the comments below.",
+    "translations": {
+      "en": "But, let us know in the comments below.",
+      "ta": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd, \u0b95\u0bc0\u0bb4\u0bc7 \u0b89\u0bb3\u0bcd\u0bb3 \u0b95\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 57,
+    "start": 205.0,
+    "end": 206.14,
+    "original_text": "If you are not currently watching this Summary terrace..",
+    "translations": {
+      "en": "If you are not currently watching this Summary terrace..",
+      "ta": "\u0b87\u0ba8\u0bcd\u0ba4 \u0b9a\u0bc1\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bae\u0bbe\u0ba9 \u0bae\u0bca\u0b9f\u0bcd\u0b9f\u0bc8 \u0bae\u0bbe\u0b9f\u0bbf\u0baf\u0bc8 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bb1\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8 \u0b8e\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd.."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 58,
+    "start": 206.14,
+    "end": 207.14,
+    "original_text": "so vaampaar..",
+    "translations": {
+      "en": "so vaampaar..",
+      "ta": "\u0b85\u0ba4\u0ba9\u0bbe\u0bb2\u0bcd \u0bb5\u0bbe\u0bae\u0bcd\u0baa\u0bbe\u0bb0\u0bcd.."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 59,
+    "start": 207.14,
+    "end": 211.42,
+    "original_text": "Ako coding testing\u4ef2ay our coding tests are online platforms..",
+    "translations": {
+      "en": "Ako coding testing\u4ef2ay our coding tests are online platforms..",
+      "ta": "\u0b85\u0b95\u0bcb \u0b95\u0bc1\u0bb1\u0bbf\u0baf\u0bc0\u0b9f\u0bcd\u0b9f\u0bc1 \u0b9a\u0bcb\u0ba4\u0ba9\u0bc8\u0b95\u0bb3\u0bcd \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bc1\u0bb1\u0bbf\u0baf\u0bc0\u0b9f\u0bcd\u0b9f\u0bc1 \u0b9a\u0bcb\u0ba4\u0ba9\u0bc8\u0b95\u0bb3\u0bcd \u0b86\u0ba9\u0bcd\u0bb2\u0bc8\u0ba9\u0bcd \u0ba4\u0bb3\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 60,
+    "start": 211.42,
+    "end": 212.86,
+    "original_text": "jaa Sun waitin..",
+    "translations": {
+      "en": "jaa Sun waitin..",
+      "ta": "\u0baa\u0b95\u0bbf\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bc2\u0bb0\u0bbf\u0baf\u0ba9\u0bcd \u0b95\u0bbe\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd.."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 61,
+    "start": 212.94,
+    "end": 214.92,
+    "original_text": "Vaampaar koka kochale \ud574\uc57c\uc774\ub098 Wing realism..",
+    "translations": {
+      "en": "Vaampaar koka kochale \ud574\uc57c\uc774\ub098 Wing realism..",
+      "ta": "\u0bb5\u0bbe\u0bae\u0bcd\u0baa\u0bbe\u0bb0\u0bcd \u0b95\u0bcb\u0b95\u0bcd\u0b95\u0bbe \u0b95\u0bcb\u0b9a\u0bcd\u0b9a\u0bb2\u0bc7 \u0bb9\u0bbe\u0bb9\u0bc8\u0ba9\u0bbe \u0bb5\u0bbf\u0b99\u0bcd \u0bb0\u0bbf\u0baf\u0bb2\u0bbf\u0b9a\u0bae\u0bcd.."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 62,
+    "start": 214.92,
+    "end": 218.02,
+    "original_text": "ya thick optree isuki ACL keep your system open..",
+    "translations": {
+      "en": "ya thick optree isuki ACL keep your system open..",
+      "ta": "\u0ba4\u0b9f\u0bbf\u0bae\u0ba9\u0bbe\u0ba9 \u0b86\u0baa\u0bcd\u0b9f\u0bcd\u0bb0\u0bc0 \u0b87\u0b9a\u0bc1\u0b95\u0bbf \u0b8f\u0b9a\u0bbf\u0b8e\u0bb2\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bbf\u0bb8\u0bcd\u0b9f\u0ba4\u0bcd\u0ba4\u0bc8\u0ba4\u0bcd \u0ba4\u0bbf\u0bb1\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb5\u0bc8\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd.."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 63,
+    "start": 218.02,
+    "end": 219.02,
+    "original_text": "\uc2dc\uac04 till the end of the concentrating..",
+    "translations": {
+      "en": "\uc2dc\uac04 till the end of the concentrating..",
+      "ta": "\uc2dc\uac04 \u0b9a\u0bc6\u0bb1\u0bbf\u0bb5\u0bc2\u0b9f\u0bcd\u0b9f\u0bb2\u0bcd \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bc1\u0bae\u0bcd \u0bb5\u0bb0\u0bc8.."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 64,
+    "start": 219.02,
+    "end": 221.02,
+    "original_text": "the behalf of favere\u30fc\u30c8 kins kapta..",
+    "translations": {
+      "en": "the behalf of favere\u30fc\u30c8 kins kapta..",
+      "ta": "favere\u30fc\u30c8 \u0b95\u0bbf\u0ba9\u0bcd\u0bb8\u0bcd \u0b95\u0baa\u0bcd\u0ba4\u0bbe \u0b9a\u0bbe\u0bb0\u0bcd\u0baa\u0bbe\u0b95.."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 65,
+    "start": 221.02,
+    "end": 223.44,
+    "original_text": "Brain service Us Todour Cloud Component.",
+    "translations": {
+      "en": "Brain service Us Todour Cloud Component.",
+      "ta": "Brain Service Us Todour Cloud Component."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 66,
+    "start": 223.44,
+    "end": 224.86,
+    "original_text": "\u200b\u200b\u200bEs is the web type & \u043f\u0441\u0438\u0445ed function ads showing sound level details and details..",
+    "translations": {
+      "en": "\u200b\u200b\u200bEs is the web type & \u043f\u0441\u0438\u0445ed function ads showing sound level details and details..",
+      "ta": "Es \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b92\u0bb2\u0bbf \u0ba8\u0bbf\u0bb2\u0bc8 \u0bb5\u0bbf\u0bb5\u0bb0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0bb5\u0bbf\u0bb5\u0bb0\u0b99\u0bcd\u0b95\u0bb3\u0bc8\u0b95\u0bcd \u0b95\u0bbe\u0b9f\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b87\u0ba3\u0bc8\u0baf \u0bb5\u0b95\u0bc8 & \u043f\u0441\u0438\u0445ed \u0b9a\u0bc6\u0baf\u0bb2\u0bcd\u0baa\u0bbe\u0b9f\u0bc1 \u0bb5\u0bbf\u0bb3\u0bae\u0bcd\u0baa\u0bb0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b86\u0b95\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 67,
+    "start": 224.86,
+    "end": 229.36,
+    "original_text": "Kanadeca silkat\ufffd\ufffd\uace0 &\uac00\uc9c0\uace0 Shindryea invests the volumes of a solid material.",
+    "translations": {
+      "en": "Kanadeca silkat\ufffd\ufffd\uace0 &\uac00\uc9c0\uace0 Shindryea invests the volumes of a solid material.",
+      "ta": "\u0b95\u0ba9\u0b9f\u0bc7\u0b95\u0bbe \u0b9a\u0bbf\u0bb2\u0bcd\u0b95\u0bbe\u0b9f\u0bcd & \u0bb7\u0bbf\u0ba3\u0bcd\u0b9f\u0bcd\u0bb0\u0bbf\u0baf\u0bbe \u0b92\u0bb0\u0bc1 \u0ba4\u0bbf\u0b9f\u0baa\u0bcd\u0baa\u0bca\u0bb0\u0bc1\u0bb3\u0bbf\u0ba9\u0bcd \u0b85\u0bb3\u0bb5\u0bc8 \u0bae\u0bc1\u0ba4\u0bb2\u0bc0\u0b9f\u0bc1 \u0b9a\u0bc6\u0baf\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 68,
+    "start": 229.36,
+    "end": 231.34,
+    "original_text": "Variation use for simple setting changes..",
+    "translations": {
+      "en": "Variation use for simple setting changes..",
+      "ta": "\u0b8e\u0bb3\u0bbf\u0baf \u0b85\u0bae\u0bc8\u0baa\u0bcd\u0baa\u0bc1 \u0bae\u0bbe\u0bb1\u0bcd\u0bb1\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0bae\u0bbe\u0bb1\u0bc1\u0baa\u0bbe\u0b9f\u0bc1 \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0bbe\u0b9f\u0bc1.."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 69,
+    "start": 231.34,
+    "end": 235.2,
+    "original_text": "hidholihan alas",
+    "translations": {
+      "en": "hidholihan alas",
+      "ta": "\u0bb9\u0bbf\u0b9f\u0bcb\u0bb2\u0bbf\u0bb9\u0bbe\u0ba9\u0bcd \u0ba4\u0bb3\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 70,
+    "start": 234.0,
+    "end": 237.58,
+    "original_text": "4-2 years ago, we used to save photos for our phone.",
+    "translations": {
+      "en": "4-2 years ago, we used to save photos for our phone.",
+      "ta": "4-2 \u0b86\u0ba3\u0bcd\u0b9f\u0bc1\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0bae\u0bc1\u0ba9\u0bcd\u0baa\u0bc1, \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bca\u0bb2\u0bc8\u0baa\u0bc7\u0b9a\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0baa\u0bc1\u0b95\u0bc8\u0baa\u0bcd\u0baa\u0b9f\u0b99\u0bcd\u0b95\u0bb3\u0bc8\u0b9a\u0bcd \u0b9a\u0bc7\u0bae\u0bbf\u0ba4\u0bcd\u0ba4\u0bc1 \u0bb5\u0bc8\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 71,
+    "start": 237.58,
+    "end": 240.24,
+    "original_text": "In which, we used to take photos of my phone.",
+    "translations": {
+      "en": "In which, we used to take photos of my phone.",
+      "ta": "\u0b85\u0ba4\u0bbf\u0bb2\u0bcd, \u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba9\u0ba4\u0bc1 \u0baa\u0bcb\u0ba9\u0bc8 \u0baa\u0bc1\u0b95\u0bc8\u0baa\u0bcd\u0baa\u0b9f\u0bae\u0bcd \u0b8e\u0b9f\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bc1 \u0bb5\u0bb4\u0b95\u0bcd\u0b95\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 72,
+    "start": 240.24,
+    "end": 242.38,
+    "original_text": "But today we can keep photos of our phone.",
+    "translations": {
+      "en": "But today we can keep photos of our phone.",
+      "ta": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0b87\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba8\u0bae\u0bcd \u0baa\u0bcb\u0ba9\u0bbf\u0ba9\u0bcd \u0baa\u0bcb\u0b9f\u0bcd\u0b9f\u0bcb\u0b95\u0bcd\u0b95\u0bb3\u0bc8 \u0bb5\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bcd \u0b95\u0bca\u0bb3\u0bcd\u0bb3\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 73,
+    "start": 242.38,
+    "end": 245.96,
+    "original_text": "We can upload them in Google, Google Drive.",
+    "translations": {
+      "en": "We can upload them in Google, Google Drive.",
+      "ta": "\u0b85\u0bb5\u0bb1\u0bcd\u0bb1\u0bc8 \u0ba8\u0bbe\u0bae\u0bcd \u0b95\u0bc2\u0b95\u0bc1\u0bb3\u0bcd, \u0b95\u0bc2\u0b95\u0bc1\u0bb3\u0bcd \u0b9f\u0bbf\u0bb0\u0bc8\u0bb5\u0bbf\u0bb2\u0bcd \u0baa\u0ba4\u0bbf\u0bb5\u0bc7\u0bb1\u0bcd\u0bb1\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 74,
+    "start": 245.96,
+    "end": 248.04,
+    "original_text": "And we can delete them from our phone.",
+    "translations": {
+      "en": "And we can delete them from our phone.",
+      "ta": "\u0bae\u0bc7\u0bb2\u0bc1\u0bae\u0bcd \u0b85\u0bb5\u0bb1\u0bcd\u0bb1\u0bc8 \u0ba8\u0bae\u0bcd \u0baa\u0bcb\u0ba9\u0bbf\u0bb2\u0bcd \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0ba8\u0bc0\u0b95\u0bcd\u0b95\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 75,
+    "start": 248.04,
+    "end": 251.66,
+    "original_text": "When we take photos of our phone, we will download them.",
+    "translations": {
+      "en": "When we take photos of our phone, we will download them.",
+      "ta": "\u0ba8\u0bae\u0ba4\u0bc1 \u0baa\u0bcb\u0ba9\u0bc8 \u0baa\u0bc1\u0b95\u0bc8\u0baa\u0bcd\u0baa\u0b9f\u0bae\u0bcd \u0b8e\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd\u0baa\u0bcb\u0ba4\u0bc1, \u200b\u200b\u0b85\u0bb5\u0bb1\u0bcd\u0bb1\u0bc8 \u0b9f\u0bb5\u0bc1\u0ba9\u0bcd\u0bb2\u0bcb\u0b9f\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bc1 \u0bb5\u0bbf\u0b9f\u0bc1\u0bb5\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 76,
+    "start": 251.66,
+    "end": 254.3,
+    "original_text": "Our phone is now open.",
+    "translations": {
+      "en": "Our phone is now open.",
+      "ta": "\u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bca\u0bb2\u0bc8\u0baa\u0bc7\u0b9a\u0bbf \u0b87\u0baa\u0bcd\u0baa\u0bcb\u0ba4\u0bc1 \u0ba4\u0bbf\u0bb1\u0b95\u0bcd\u0b95\u0baa\u0bcd\u0baa\u0b9f\u0bcd\u0b9f\u0bc1\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 77,
+    "start": 254.3,
+    "end": 257.14,
+    "original_text": "So we have taken a new laptop.",
+    "translations": {
+      "en": "So we have taken a new laptop.",
+      "ta": "\u0b85\u0ba4\u0ba9\u0bbe\u0bb2\u0bcd \u0baa\u0bc1\u0ba4\u0bbf\u0baf \u0bb2\u0bc7\u0baa\u0bcd\u0b9f\u0bbe\u0baa\u0bcd \u0b8e\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bb3\u0bcd\u0bb3\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 78,
+    "start": 257.14,
+    "end": 262.4,
+    "original_text": "If we are interested in our internet, then we can access this data.",
+    "translations": {
+      "en": "If we are interested in our internet, then we can access this data.",
+      "ta": "\u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0ba3\u0bc8\u0baf\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0b86\u0bb0\u0bcd\u0bb5\u0bae\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd, \u0b87\u0ba8\u0bcd\u0ba4\u0ba4\u0bcd \u0ba4\u0bb0\u0bb5\u0bc8 \u0b85\u0ba3\u0bc1\u0b95\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 79,
+    "start": 262.4,
+    "end": 264.4,
+    "original_text": "So we can take a cloud.",
+    "translations": {
+      "en": "So we can take a cloud.",
+      "ta": "\u0b8e\u0ba9\u0bb5\u0bc7 \u0ba8\u0bbe\u0bae\u0bcd \u0b92\u0bb0\u0bc1 \u0bae\u0bc7\u0b95\u0ba4\u0bcd\u0ba4\u0bc8 \u0b8e\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 80,
+    "start": 263.0,
+    "end": 272.02,
+    "original_text": "blanket rasgu \uc2f8 mundo is wrong which means we arerd to the Shakti jahts of anything system.",
+    "translations": {
+      "en": "blanket rasgu \uc2f8 mundo is wrong which means we arerd to the Shakti jahts of anything system.",
+      "ta": "\u0baa\u0bcb\u0bb0\u0bcd\u0bb5\u0bc8 rasgu \uc2f8 \u0bae\u0bc1\u0ba3\u0bcd\u0b9f\u0bcb \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0ba4\u0bb5\u0bb1\u0bbe\u0ba9\u0ba4\u0bc1, \u0b85\u0ba4\u0bbe\u0bb5\u0ba4\u0bc1 \u0ba8\u0bbe\u0bae\u0bcd \u0b8e\u0ba8\u0bcd\u0ba4 \u0b85\u0bae\u0bc8\u0baa\u0bcd\u0baa\u0bbf\u0bb2\u0bc1\u0bae\u0bcd \u0b9a\u0b95\u0bcd\u0ba4\u0bbf \u0b9c\u0bbe\u0b9f\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 81,
+    "start": 272.02,
+    "end": 278.12,
+    "original_text": "enfJen itself is less pity than what I aur radirale you have built in life.",
+    "translations": {
+      "en": "enfJen itself is less pity than what I aur radirale you have built in life.",
+      "ta": "enfJen \u0ba4\u0bbe\u0ba9\u0bc7 \u0ba8\u0bbe\u0ba9\u0bcd \u0b85\u0bb5\u0bc1\u0bb0\u0bcd \u0bb0\u0bc7\u0b9f\u0bbf\u0bb0\u0bbe\u0bb2\u0bc7 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bbe\u0bb4\u0bcd\u0b95\u0bcd\u0b95\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b95\u0b9f\u0bcd\u0b9f\u0bbf\u0baf\u0bbf\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0ba4\u0bc8 \u0bb5\u0bbf\u0b9f \u0baa\u0bb0\u0bbf\u0ba4\u0bbe\u0baa\u0bae\u0bcd \u0b95\u0bc1\u0bb1\u0bc8\u0bb5\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 82,
+    "start": 278.76,
+    "end": 285.68,
+    "original_text": "Then Sunni kao ki is a cloud computing gangi kao am saloonagwing and\u4fc2 a use of substances and just before they go.",
+    "translations": {
+      "en": "Then Sunni kao ki is a cloud computing gangi kao am saloonagwing and\u4fc2 a use of substances and just before they go.",
+      "ta": "\u0baa\u0bbf\u0ba9\u0bcd\u0ba9\u0bb0\u0bcd \u0b9a\u0ba9\u0bcd\u0ba9\u0bbf \u0b95\u0bbe\u0bb5\u0bcb \u0b95\u0bbf \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b99\u0bcd \u0b95\u0b99\u0bcd\u0b95\u0bbf \u0b95\u0bbe\u0bb5\u0bcb \u0b86\u0bae\u0bcd \u0b9a\u0bb2\u0bc2\u0ba9\u0bbe\u0b95\u0bcd\u0bb5\u0bbf\u0b99\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u4fc2 \u0baa\u0bca\u0bb0\u0bc1\u0b9f\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0bbe\u0b9f\u0bc1 \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b85\u0bb5\u0bc8 \u0b9a\u0bc6\u0bb2\u0bcd\u0bb5\u0ba4\u0bb1\u0bcd\u0b95\u0bc1 \u0b9a\u0bb1\u0bcd\u0bb1\u0bc1 \u0bae\u0bc1\u0ba9\u0bcd\u0baa\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 83,
+    "start": 285.68,
+    "end": 288.98,
+    "original_text": "If you want, let us know that we have made a call dedicated video on how to make kids",
+    "translations": {
+      "en": "If you want, let us know that we have made a call dedicated video on how to make kids",
+      "ta": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bbf\u0ba9\u0bbe\u0bb2\u0bcd, \u0b95\u0bc1\u0bb4\u0ba8\u0bcd\u0ba4\u0bc8\u0b95\u0bb3\u0bc8 \u0b8e\u0bb5\u0bcd\u0bb5\u0bbe\u0bb1\u0bc1 \u0b89\u0bb0\u0bc1\u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bc1\u0bb5\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b95\u0bc1\u0bb1\u0bbf\u0ba4\u0bcd\u0ba4 \u0baa\u0bbf\u0bb0\u0ba4\u0bcd\u0baf\u0bc7\u0b95 \u0bb5\u0bc0\u0b9f\u0bbf\u0baf\u0bcb\u0bb5\u0bc8 \u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0ba4\u0bc1\u0bb3\u0bcd\u0bb3\u0bcb\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc8 \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0ba4\u0bcd \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 84,
+    "start": 288.98,
+    "end": 291.58,
+    "original_text": "in different types of cloud computing services.",
+    "translations": {
+      "en": "in different types of cloud computing services.",
+      "ta": "\u0baa\u0bb2\u0bcd\u0bb5\u0bc7\u0bb1\u0bc1 \u0bb5\u0b95\u0bc8\u0baf\u0bbe\u0ba9 \u0b95\u0bbf\u0bb3\u0bb5\u0bc1\u0b9f\u0bcd \u0b95\u0bae\u0bcd\u0baa\u0bcd\u0baf\u0bc2\u0b9f\u0bcd\u0b9f\u0bbf\u0b99\u0bcd \u0b9a\u0bc7\u0bb5\u0bc8\u0b95\u0bb3\u0bbf\u0bb2\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 85,
+    "start": 291.58,
+    "end": 302.72,
+    "original_text": "We will ask you all carefully.",
+    "translations": {
+      "en": "We will ask you all carefully.",
+      "ta": "\u0ba8\u0bbe\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b85\u0ba9\u0bc8\u0bb5\u0bb0\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0b95\u0bb5\u0ba9\u0bae\u0bbe\u0b95\u0b95\u0bcd \u0b95\u0bc7\u0b9f\u0bcd\u0baa\u0bcb\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 86,
+    "start": 293.0,
+    "end": 301.88,
+    "original_text": "\u0422\u043e cosmic texture carbon Lalan'maskan Travis",
+    "translations": {
+      "en": "\u0422\u043e cosmic texture carbon Lalan'maskan Travis",
+      "ta": "\u0422\u043e \u0b85\u0ba3\u0bcd\u0b9f \u0b85\u0bae\u0bc8\u0baa\u0bcd\u0baa\u0bc1 \u0b95\u0bbe\u0bb0\u0bcd\u0baa\u0ba9\u0bcd Lalan'maskan Travis"
+    },
+    "embeddings": {}
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "segment_index": 0,
+    "start": 0.0,
+    "end": 3.0,
+    "original_text": "Take a numbrella with you.",
+    "translations": {
+      "en": "Take a numbrella with you.",
+      "ta": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b9f\u0ba9\u0bcd \u0b92\u0bb0\u0bc1 \u0b95\u0bc1\u0b9f\u0bc8\u0baf\u0bc8 \u0b8e\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bcd \u0b95\u0bca\u0bb3\u0bcd\u0bb3\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 1,
+    "start": 3.0,
+    "end": 6.0,
+    "original_text": "It's getting cold outside.",
+    "translations": {
+      "en": "It's getting cold outside.",
+      "ta": "\u0bb5\u0bc6\u0bb3\u0bbf\u0baf\u0bbf\u0bb2\u0bcd \u0b95\u0bc1\u0bb3\u0bbf\u0bb0\u0bcd \u0b85\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 2,
+    "start": 6.0,
+    "end": 9.0,
+    "original_text": "I go to the gym every morning.",
+    "translations": {
+      "en": "I go to the gym every morning.",
+      "ta": "\u0ba8\u0bbe\u0ba9\u0bcd \u0ba4\u0bbf\u0ba9\u0bae\u0bc1\u0bae\u0bcd \u0b95\u0bbe\u0bb2\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b9c\u0bbf\u0bae\u0bcd\u0bae\u0bbf\u0bb1\u0bcd\u0b95\u0bc1 \u0b9a\u0bc6\u0bb2\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 3,
+    "start": 9.0,
+    "end": 11.0,
+    "original_text": "Make a cake.",
+    "translations": {
+      "en": "Make a cake.",
+      "ta": "\u0b92\u0bb0\u0bc1 \u0b95\u0bc7\u0b95\u0bcd \u0baa\u0ba3\u0bcd\u0ba3\u0bc1\u0b99\u0bcd\u0b95."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 4,
+    "start": 11.0,
+    "end": 14.0,
+    "original_text": "It takes time to learn English.",
+    "translations": {
+      "en": "It takes time to learn English.",
+      "ta": "\u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0bae\u0bcd \u0b95\u0bb1\u0bcd\u0b95 \u0ba8\u0bc7\u0bb0\u0bae\u0bcd \u0b8e\u0b9f\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 5,
+    "start": 14.0,
+    "end": 17.0,
+    "original_text": "I need to get a new phone.",
+    "translations": {
+      "en": "I need to get a new phone.",
+      "ta": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b92\u0bb0\u0bc1 \u0baa\u0bc1\u0ba4\u0bbf\u0baf \u0baa\u0bcb\u0ba9\u0bcd \u0bb5\u0bbe\u0b99\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 6,
+    "start": 17.0,
+    "end": 20.0,
+    "original_text": "Do your homework.",
+    "translations": {
+      "en": "Do your homework.",
+      "ta": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bc0\u0b9f\u0bcd\u0b9f\u0bc1\u0baa\u0bcd\u0baa\u0bbe\u0b9f\u0bae\u0bcd \u0baa\u0ba3\u0bcd\u0ba3\u0bc1\u0b99\u0bcd\u0b95."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 7,
+    "start": 20.0,
+    "end": 30.0,
+    "original_text": "I think it's a good idea.",
+    "translations": {
+      "en": "I think it's a good idea.",
+      "ta": "\u0b87\u0ba4\u0bc1 \u0b92\u0bb0\u0bc1 \u0ba8\u0bb2\u0bcd\u0bb2 \u0baf\u0bcb\u0b9a\u0ba9\u0bc8 \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba8\u0bbf\u0ba9\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  }
+]

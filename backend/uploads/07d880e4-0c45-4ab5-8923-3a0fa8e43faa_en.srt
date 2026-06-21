@@ -1,0 +1,32 @@
+1
+00:00:00,000 --> 00:00:03,000
+Take a numbrella with you.
+
+2
+00:00:03,000 --> 00:00:06,000
+It's getting cold outside.
+
+3
+00:00:06,000 --> 00:00:09,000
+I go to the gym every morning.
+
+4
+00:00:09,000 --> 00:00:11,000
+Make a cake.
+
+5
+00:00:11,000 --> 00:00:14,000
+It takes time to learn English.
+
+6
+00:00:14,000 --> 00:00:17,000
+I need to get a new phone.
+
+7
+00:00:17,000 --> 00:00:20,000
+Do your homework.
+
+8
+00:00:20,000 --> 00:00:30,000
+I think it's a good idea.
+

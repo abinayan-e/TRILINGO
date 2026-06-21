@@ -1,0 +1,750 @@
+[
+  {
+    "segment_index": 0,
+    "start": 0.0,
+    "end": 5.4,
+    "original_text": "I think you already know that if you want to improve your English speaking skills, you",
+    "translations": {
+      "en": "I think you already know that if you want to improve your English speaking skills, you",
+      "tanglish": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0bae\u0bcd \u0baa\u0bc7\u0b9a\u0bc1\u0bae\u0bcd \u0ba4\u0bbf\u0bb1\u0ba9\u0bc8 \u0bae\u0bc7\u0bae\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bbf\u0ba9\u0bbe\u0bb2\u0bcd, \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b8f\u0bb1\u0bcd\u0b95\u0ba9\u0bb5\u0bc7 \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bc1\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba8\u0bbf\u0ba9\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 1,
+    "start": 5.4,
+    "end": 7.24,
+    "original_text": "have to practice, right?",
+    "translations": {
+      "en": "have to practice, right?",
+      "tanglish": "\u0baa\u0baf\u0bbf\u0bb1\u0bcd\u0b9a\u0bbf \u0b9a\u0bc6\u0baf\u0bcd\u0baf \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd, \u0b87\u0bb2\u0bcd\u0bb2\u0bc8\u0baf\u0bbe?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 2,
+    "start": 7.24,
+    "end": 9.0,
+    "original_text": "You have to speak.",
+    "translations": {
+      "en": "You have to speak.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bc7\u0b9a \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 3,
+    "start": 9.0,
+    "end": 12.24,
+    "original_text": "Studying grammar, who never improve your speaking.",
+    "translations": {
+      "en": "Studying grammar, who never improve your speaking.",
+      "tanglish": "\u0b87\u0bb2\u0b95\u0bcd\u0b95\u0ba3\u0ba4\u0bcd\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0ba4\u0bc1, \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bc8 \u0b92\u0bb0\u0bc1\u0baa\u0bcb\u0ba4\u0bc1\u0bae\u0bcd \u0bae\u0bc7\u0bae\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bbe\u0ba4\u0bb5\u0bb0\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 4,
+    "start": 12.24,
+    "end": 15.96,
+    "original_text": "Listening to English alone, who never improve your speaking.",
+    "translations": {
+      "en": "Listening to English alone, who never improve your speaking.",
+      "tanglish": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bc8 \u0b92\u0bb0\u0bc1\u0baa\u0bcb\u0ba4\u0bc1\u0bae\u0bcd \u0bae\u0bc7\u0bae\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bbe\u0ba4 \u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0ba4\u0bcd\u0ba4\u0bc8 \u0bae\u0b9f\u0bcd\u0b9f\u0bc1\u0bae\u0bcd \u0b95\u0bc7\u0b9f\u0bcd\u0baa\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 5,
+    "start": 15.96,
+    "end": 18.52,
+    "original_text": "You have to actually speak.",
+    "translations": {
+      "en": "You have to actually speak.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b89\u0ba3\u0bcd\u0bae\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0baa\u0bc7\u0b9a \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 6,
+    "start": 18.52,
+    "end": 21.76,
+    "original_text": "But what if you don't have someone to talk to in English?",
+    "translations": {
+      "en": "But what if you don't have someone to talk to in English?",
+      "tanglish": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0ba4\u0bcd\u0ba4\u0bbf\u0bb2\u0bcd \u0baa\u0bc7\u0b9a\u0bc1\u0bb5\u0ba4\u0bb1\u0bcd\u0b95\u0bc1 \u0b92\u0bb0\u0bc1\u0bb5\u0bb0\u0bcd \u0b87\u0bb2\u0bcd\u0bb2\u0bc8\u0baf\u0bc6\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9 \u0b9a\u0bc6\u0baf\u0bcd\u0bb5\u0ba4\u0bc1?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 7,
+    "start": 21.76,
+    "end": 23.72,
+    "original_text": "How can you practice then?",
+    "translations": {
+      "en": "How can you practice then?",
+      "tanglish": "\u0baa\u0bbf\u0bb1\u0b95\u0bc1 \u0b8e\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0baa\u0baf\u0bbf\u0bb1\u0bcd\u0b9a\u0bbf \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bb2\u0bbe\u0bae\u0bcd?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 8,
+    "start": 23.72,
+    "end": 29.6,
+    "original_text": "Well, there's a technique that allows you to learn to speak English by yourself.",
+    "translations": {
+      "en": "Well, there's a technique that allows you to learn to speak English by yourself.",
+      "tanglish": "\u0b9a\u0bb0\u0bbf, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bc7 \u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0bae\u0bcd \u0baa\u0bc7\u0b9a \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0bb3 \u0b85\u0ba9\u0bc1\u0bae\u0ba4\u0bbf\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0b92\u0bb0\u0bc1 \u0ba8\u0bc1\u0b9f\u0bcd\u0baa\u0bae\u0bcd \u0b89\u0bb3\u0bcd\u0bb3\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 9,
+    "start": 29.6,
+    "end": 30.6,
+    "original_text": "You have to speak.",
+    "translations": {
+      "en": "You have to speak.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bc7\u0b9a \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 10,
+    "start": 29.0,
+    "end": 31.26,
+    "original_text": "Impartner is required.",
+    "translations": {
+      "en": "Impartner is required.",
+      "tanglish": "\u0baa\u0b99\u0bcd\u0b95\u0bc1\u0ba4\u0bbe\u0bb0\u0bb0\u0bcd \u0ba4\u0bc7\u0bb5\u0bc8."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 11,
+    "start": 31.26,
+    "end": 35.68,
+    "original_text": "This technique can help improve many aspects of your spoken English.",
+    "translations": {
+      "en": "This technique can help improve many aspects of your spoken English.",
+      "tanglish": "\u0b87\u0ba8\u0bcd\u0ba4 \u0ba8\u0bc1\u0b9f\u0bcd\u0baa\u0bae\u0bcd \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bc7\u0b9a\u0bc1\u0bae\u0bcd \u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0ba4\u0bcd\u0ba4\u0bbf\u0ba9\u0bcd \u0baa\u0bb2 \u0b85\u0bae\u0bcd\u0b9a\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0bae\u0bc7\u0bae\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0b89\u0ba4\u0bb5\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 12,
+    "start": 35.68,
+    "end": 42.72,
+    "original_text": "Your sentence structure, your grammar, your vocabulary, and most importantly, your ability",
+    "translations": {
+      "en": "Your sentence structure, your grammar, your vocabulary, and most importantly, your ability",
+      "tanglish": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bbf\u0baf \u0b85\u0bae\u0bc8\u0baa\u0bcd\u0baa\u0bc1, \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0bb2\u0b95\u0bcd\u0b95\u0ba3\u0bae\u0bcd, \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bca\u0bb1\u0bcd\u0b95\u0bb3\u0b9e\u0bcd\u0b9a\u0bbf\u0baf\u0bae\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0bae\u0bbf\u0b95 \u0bae\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0baf\u0bae\u0bbe\u0b95, \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bbf\u0bb1\u0ba9\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 13,
+    "start": 42.72,
+    "end": 46.519999999999996,
+    "original_text": "to express your thoughts and ideas effectively.",
+    "translations": {
+      "en": "to express your thoughts and ideas effectively.",
+      "tanglish": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0ba3\u0bcd\u0ba3\u0b99\u0bcd\u0b95\u0bb3\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0baf\u0bcb\u0b9a\u0ba9\u0bc8\u0b95\u0bb3\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0ba4\u0bbf\u0bb1\u0bae\u0bcd\u0baa\u0b9f \u0bb5\u0bc6\u0bb3\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 14,
+    "start": 46.519999999999996,
+    "end": 48.2,
+    "original_text": "So what is this technique?",
+    "translations": {
+      "en": "So what is this technique?",
+      "tanglish": "\u0b8e\u0ba9\u0bb5\u0bc7 \u0b87\u0ba8\u0bcd\u0ba4 \u0ba8\u0bc1\u0b9f\u0bcd\u0baa\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0ba9?"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 15,
+    "start": 48.2,
+    "end": 50.72,
+    "original_text": "Well here's what it is.",
+    "translations": {
+      "en": "Well here's what it is.",
+      "tanglish": "\u0b9a\u0bb0\u0bbf \u0b85\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0ba9 \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b87\u0b99\u0bcd\u0b95\u0bc7."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 16,
+    "start": 50.72,
+    "end": 54.519999999999996,
+    "original_text": "Learning to speak English through imitation.",
+    "translations": {
+      "en": "Learning to speak English through imitation.",
+      "tanglish": "\u0b9a\u0bbe\u0baf\u0bb2\u0bcd \u0bae\u0bc2\u0bb2\u0bae\u0bcd \u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0bae\u0bcd \u0baa\u0bc7\u0b9a \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0bb5\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 17,
+    "start": 54.519999999999996,
+    "end": 58.519999999999996,
+    "original_text": "When I say imitation, I'm not talking about repeating after",
+    "translations": {
+      "en": "When I say imitation, I'm not talking about repeating after",
+      "tanglish": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b87\u0bae\u0bbf\u0b9f\u0bc7\u0bb7\u0ba9\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0b9a\u0bca\u0ba9\u0bcd\u0ba9\u0bbe\u0bb2\u0bcd, \u0baa\u0bbf\u0bb1\u0b95\u0bc1 \u0ba4\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0ba4\u0bcd \u0ba4\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0b9a\u0bcd \u0b9a\u0bca\u0bb2\u0bcd\u0bb5\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf \u0ba8\u0bbe\u0ba9\u0bcd \u0baa\u0bc7\u0b9a\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 18,
+    "start": 58.519999999999996,
+    "end": 59.519999999999996,
+    "original_text": "nature.",
+    "translations": {
+      "en": "nature.",
+      "tanglish": "\u0b87\u0baf\u0bb1\u0bcd\u0b95\u0bc8."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 19,
+    "start": 58.0,
+    "end": 62.8,
+    "original_text": "figures using the exact same words to improve your pronunciation.",
+    "translations": {
+      "en": "figures using the exact same words to improve your pronunciation.",
+      "tanglish": "\u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b89\u0b9a\u0bcd\u0b9a\u0bb0\u0bbf\u0baa\u0bcd\u0baa\u0bc8 \u0bae\u0bc7\u0bae\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0b85\u0ba4\u0bc7 \u0bb5\u0bbe\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0baa\u0bc1\u0bb3\u0bcd\u0bb3\u0bbf\u0bb5\u0bbf\u0bb5\u0bb0\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 20,
+    "start": 62.8,
+    "end": 66.72,
+    "original_text": "I'm talking about something a little more advanced than that.",
+    "translations": {
+      "en": "I'm talking about something a little more advanced than that.",
+      "tanglish": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b85\u0ba4\u0bc8\u0bb5\u0bbf\u0b9f \u0b95\u0bca\u0b9e\u0bcd\u0b9a\u0bae\u0bcd \u0bae\u0bc7\u0bae\u0bcd\u0baa\u0b9f\u0bcd\u0b9f \u0bb5\u0bbf\u0bb7\u0baf\u0ba4\u0bcd\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf \u0baa\u0bc7\u0b9a\u0bc1\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 21,
+    "start": 66.72,
+    "end": 68.4,
+    "original_text": "Here's how it works.",
+    "translations": {
+      "en": "Here's how it works.",
+      "tanglish": "\u0b87\u0ba4\u0bc1 \u0b8e\u0bb5\u0bcd\u0bb5\u0bbe\u0bb1\u0bc1 \u0b9a\u0bc6\u0baf\u0bb2\u0bcd\u0baa\u0b9f\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b87\u0b99\u0bcd\u0b95\u0bc7."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 22,
+    "start": 68.4,
+    "end": 73.12,
+    "original_text": "You listen to a conversation, a story, or some kind of speech,",
+    "translations": {
+      "en": "You listen to a conversation, a story, or some kind of speech,",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b92\u0bb0\u0bc1 \u0b89\u0bb0\u0bc8\u0baf\u0bbe\u0b9f\u0bb2\u0bcd, \u0b92\u0bb0\u0bc1 \u0b95\u0ba4\u0bc8 \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b9a\u0bbf\u0bb2 \u0bb5\u0b95\u0bc8\u0baf\u0bbe\u0ba9 \u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bc8\u0b95\u0bcd \u0b95\u0bc7\u0b9f\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 23,
+    "start": 73.12,
+    "end": 77.36,
+    "original_text": "and then try to deliver that speech in your own words.",
+    "translations": {
+      "en": "and then try to deliver that speech in your own words.",
+      "tanglish": "\u0baa\u0bbf\u0ba9\u0bcd\u0ba9\u0bb0\u0bcd \u0b85\u0ba8\u0bcd\u0ba4 \u0b89\u0bb0\u0bc8\u0baf\u0bc8 \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bca\u0ba8\u0bcd\u0ba4 \u0bb5\u0bbe\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0bb5\u0bb4\u0b99\u0bcd\u0b95 \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 24,
+    "start": 77.36,
+    "end": 80.16,
+    "original_text": "Let's see this technique in action.",
+    "translations": {
+      "en": "Let's see this technique in action.",
+      "tanglish": "\u0b87\u0ba8\u0bcd\u0ba4 \u0ba8\u0bc1\u0b9f\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0bc8 \u0b9a\u0bc6\u0baf\u0bb2\u0bbf\u0bb2\u0bcd \u0baa\u0bbe\u0bb0\u0bcd\u0b95\u0bcd\u0b95\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 25,
+    "start": 80.16,
+    "end": 83.52,
+    "original_text": "When I was a child, when he was a child,",
+    "translations": {
+      "en": "When I was a child, when he was a child,",
+      "tanglish": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b95\u0bc1\u0bb4\u0ba8\u0bcd\u0ba4\u0bc8\u0baf\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0baa\u0bcb\u0ba4\u0bc1, \u200b\u200b\u200b\u200b\u0b85\u0bb5\u0bb0\u0bcd \u0b95\u0bc1\u0bb4\u0ba8\u0bcd\u0ba4\u0bc8\u0baf\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0baa\u0bcb\u0ba4\u0bc1,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 26,
+    "start": 83.52,
+    "end": 86.4,
+    "original_text": "my parents liked to pretend like many other parents.",
+    "translations": {
+      "en": "my parents liked to pretend like many other parents.",
+      "tanglish": "\u0b8e\u0ba9\u0bcd \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bcb\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bb2 \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bcb\u0bb0\u0bcd\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bcb\u0bb2\u0bcd \u0ba8\u0b9f\u0bbf\u0b95\u0bcd\u0b95 \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bbf\u0ba9\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 27,
+    "start": 86.4,
+    "end": 88.4,
+    "original_text": "His parents liked to...",
+    "translations": {
+      "en": "His parents liked to...",
+      "tanglish": "\u0b85\u0bb5\u0ba9\u0bc1\u0b9f\u0bc8\u0baf \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bcb\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bbf\u0ba9\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd..."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 28,
+    "start": 87.0,
+    "end": 91.96,
+    "original_text": "ten light many other parents that Santa Claus would bring us presents at Christmas.",
+    "translations": {
+      "en": "ten light many other parents that Santa Claus would bring us presents at Christmas.",
+      "tanglish": "\u0b95\u0bbf\u0bb1\u0bbf\u0bb8\u0bcd\u0ba4\u0bc1\u0bae\u0bb8\u0bbf\u0bb2\u0bcd \u0b9a\u0bbe\u0ba3\u0bcd\u0b9f\u0bbe \u0b95\u0bbf\u0bb3\u0bbe\u0bb8\u0bcd \u0b8e\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0bb0\u0bbf\u0b9a\u0bc1\u0b95\u0bb3\u0bc8 \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bc1 \u0bb5\u0bb0\u0bc1\u0bb5\u0bbe\u0bb0\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0baa\u0bb2 \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bcb\u0bb0\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0baa\u0ba4\u0bcd\u0ba4\u0bc1 \u0bb5\u0bc6\u0bb3\u0bbf\u0b9a\u0bcd\u0b9a\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 29,
+    "start": 92.6,
+    "end": 96.6,
+    "original_text": "He parents like to pretend that Santa Claus would bring them presents at Christmas.",
+    "translations": {
+      "en": "He parents like to pretend that Santa Claus would bring them presents at Christmas.",
+      "tanglish": "\u0b95\u0bbf\u0bb1\u0bbf\u0bb8\u0bcd\u0ba4\u0bc1\u0bae\u0bb8\u0bbf\u0bb2\u0bcd \u0b9a\u0bbe\u0ba3\u0bcd\u0b9f\u0bbe \u0b95\u0bbf\u0bb3\u0bbe\u0bb8\u0bcd \u0baa\u0bb0\u0bbf\u0b9a\u0bc1\u0b95\u0bb3\u0bc8\u0b95\u0bcd \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bc1 \u0bb5\u0bb0\u0bc1\u0bb5\u0bbe\u0bb0\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0b85\u0bb5\u0bb0\u0ba4\u0bc1 \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bcb\u0bb0\u0bcd \u0baa\u0bbe\u0b9a\u0bbe\u0b99\u0bcd\u0b95\u0bc1 \u0b9a\u0bc6\u0baf\u0bcd\u0baf \u0bb5\u0bbf\u0bb0\u0bc1\u0bae\u0bcd\u0baa\u0bc1\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 30,
+    "start": 97.4,
+    "end": 99.8,
+    "original_text": "So when my siblings and I would wake up on Christmas morning,",
+    "translations": {
+      "en": "So when my siblings and I would wake up on Christmas morning,",
+      "tanglish": "\u0ba8\u0bbe\u0ba9\u0bc1\u0bae\u0bcd \u0b8e\u0ba9\u0bcd \u0b89\u0b9f\u0ba9\u0bcd\u0baa\u0bbf\u0bb1\u0ba8\u0bcd\u0ba4\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bc1\u0bae\u0bcd \u0b95\u0bbf\u0bb1\u0bbf\u0bb8\u0bcd\u0ba4\u0bc1\u0bae\u0bb8\u0bcd \u0b95\u0bbe\u0bb2\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b8e\u0bb4\u0bc1\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0baa\u0bcb\u0ba4\u0bc1,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 31,
+    "start": 100.36,
+    "end": 103.16,
+    "original_text": "so when he and his siblings would wake up on Christmas morning,",
+    "translations": {
+      "en": "so when he and his siblings would wake up on Christmas morning,",
+      "tanglish": "\u0b85\u0ba4\u0ba9\u0bbe\u0bb2\u0bcd \u0b85\u0bb5\u0ba9\u0bc1\u0bae\u0bcd \u0b85\u0bb5\u0ba9\u0ba4\u0bc1 \u0b89\u0b9f\u0ba9\u0bcd\u0baa\u0bbf\u0bb1\u0baa\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bc1\u0bae\u0bcd \u0b95\u0bbf\u0bb1\u0bbf\u0bb8\u0bcd\u0ba4\u0bc1\u0bae\u0bb8\u0bcd \u0b95\u0bbe\u0bb2\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b8e\u0bb4\u0bc1\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0baa\u0bcb\u0ba4\u0bc1,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 32,
+    "start": 103.72,
+    "end": 107.72,
+    "original_text": "there would be a bunch of presents from supposedly Santa Claus sitting in front of the fireplace.",
+    "translations": {
+      "en": "there would be a bunch of presents from supposedly Santa Claus sitting in front of the fireplace.",
+      "tanglish": "\u0ba8\u0bc6\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bbf\u0b9f\u0bae\u0bcd \u0bae\u0bc1\u0ba9\u0bcd \u0b85\u0bae\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0b9a\u0bbe\u0ba3\u0bcd\u0b9f\u0bbe \u0b95\u0bbf\u0bb3\u0bbe\u0bb8\u0bbf\u0b9f\u0bae\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0b92\u0bb0\u0bc1 \u0b95\u0bca\u0ba4\u0bcd\u0ba4\u0bc1 \u0baa\u0bb0\u0bbf\u0b9a\u0bc1\u0b95\u0bb3\u0bcd \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 33,
+    "start": 108.28,
+    "end": 113.56,
+    "original_text": "Debbie a bunch of presents from supposedly Santa Claus sitting in front of the fireplace.",
+    "translations": {
+      "en": "Debbie a bunch of presents from supposedly Santa Claus sitting in front of the fireplace.",
+      "tanglish": "\u0ba8\u0bc6\u0bb0\u0bc1\u0baa\u0bcd\u0baa\u0bbf\u0b9f\u0bae\u0bcd \u0bae\u0bc1\u0ba9\u0bcd \u0b85\u0bae\u0bb0\u0bcd\u0ba8\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0b9a\u0bbe\u0ba3\u0bcd\u0b9f\u0bbe \u0b95\u0bbf\u0bb3\u0bbe\u0bb8\u0bbf\u0b9f\u0bae\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0b9f\u0bc6\u0baa\u0bbf \u0b92\u0bb0\u0bc1 \u0b95\u0bca\u0ba4\u0bcd\u0ba4\u0bc1 \u0baa\u0bb0\u0bbf\u0b9a\u0bc1\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 34,
+    "start": 114.03999999999999,
+    "end": 115.64,
+    "original_text": "So that's how it works.",
+    "translations": {
+      "en": "So that's how it works.",
+      "tanglish": "\u0b8e\u0ba9\u0bb5\u0bc7 \u0b85\u0ba4\u0bc1 \u0b8e\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0bb5\u0bc7\u0bb2\u0bc8 \u0b9a\u0bc6\u0baf\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 35,
+    "start": 115.64,
+    "end": 117.64,
+    "original_text": "But that's just one way.",
+    "translations": {
+      "en": "But that's just one way.",
+      "tanglish": "\u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0b85\u0ba4\u0bc1 \u0b92\u0bb0\u0bc1 \u0bb5\u0bb4\u0bbf\u0ba4\u0bbe\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 36,
+    "start": 117.0,
+    "end": 123.72,
+    "original_text": "do it. There are other ways too. For example, instead of imitating very small portions of",
+    "translations": {
+      "en": "do it. There are other ways too. For example, instead of imitating very small portions of",
+      "tanglish": "\u0b85\u0ba4\u0bc8 \u0b9a\u0bc6\u0baf\u0bcd. \u0bb5\u0bc7\u0bb1\u0bc1 \u0bb5\u0bb4\u0bbf\u0b95\u0bb3\u0bc1\u0bae\u0bcd \u0b89\u0bb3\u0bcd\u0bb3\u0ba9. \u0b8e\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bcd\u0b95\u0bbe\u0b9f\u0bcd\u0b9f\u0bbe\u0b95, \u0bae\u0bbf\u0b95\u0b9a\u0bcd \u0b9a\u0bbf\u0bb1\u0bbf\u0baf \u0baa\u0b95\u0bc1\u0ba4\u0bbf\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0ba9\u0bcd\u0baa\u0bb1\u0bcd\u0bb1\u0bc1\u0bb5\u0ba4\u0bb1\u0bcd\u0b95\u0bc1\u0baa\u0bcd \u0baa\u0ba4\u0bbf\u0bb2\u0bbe\u0b95"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 37,
+    "start": 123.72,
+    "end": 131.08,
+    "original_text": "speech, like phrases and short sentences, you can imitate larger portions of speech. So in this",
+    "translations": {
+      "en": "speech, like phrases and short sentences, you can imitate larger portions of speech. So in this",
+      "tanglish": "\u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bc1, \u0b9a\u0bca\u0bb1\u0bcd\u0bb1\u0bca\u0b9f\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b9a\u0bbf\u0bb1\u0bbf\u0baf \u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bbf\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bcb\u0ba9\u0bcd\u0bb1\u0bb5\u0bc8, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bbf\u0ba9\u0bcd \u0baa\u0bc6\u0bb0\u0bbf\u0baf \u0baa\u0b95\u0bc1\u0ba4\u0bbf\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0ba9\u0bcd\u0baa\u0bb1\u0bcd\u0bb1\u0bb2\u0bbe\u0bae\u0bcd. \u0b8e\u0ba9\u0bb5\u0bc7 \u0b87\u0ba4\u0bbf\u0bb2\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 38,
+    "start": 131.08,
+    "end": 137.56,
+    "original_text": "case, you wait until the speaker complies a thought or an idea, then pause and try to express",
+    "translations": {
+      "en": "case, you wait until the speaker complies a thought or an idea, then pause and try to express",
+      "tanglish": "\u0bb5\u0bb4\u0b95\u0bcd\u0b95\u0bbf\u0bb2\u0bcd, \u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bbe\u0bb3\u0bb0\u0bcd \u0b92\u0bb0\u0bc1 \u0b8e\u0ba3\u0bcd\u0ba3\u0bae\u0bcd \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0baf\u0bcb\u0b9a\u0ba9\u0bc8\u0baf\u0bc8 \u0ba8\u0bbf\u0bb1\u0bc8\u0bb5\u0bc7\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0bb5\u0bb0\u0bc8 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b95\u0bbe\u0ba4\u0bcd\u0ba4\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1, \u0baa\u0bbf\u0ba9\u0bcd\u0ba9\u0bb0\u0bcd \u0b87\u0b9f\u0bc8\u0ba8\u0bbf\u0bb1\u0bc1\u0ba4\u0bcd\u0ba4\u0bbf, \u0bb5\u0bc6\u0bb3\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 39,
+    "start": 137.56,
+    "end": 144.12,
+    "original_text": "that idea yourself. Another approach is to simply listen to the whole speech and then try to",
+    "translations": {
+      "en": "that idea yourself. Another approach is to simply listen to the whole speech and then try to",
+      "tanglish": "\u0b85\u0ba8\u0bcd\u0ba4 \u0baf\u0bcb\u0b9a\u0ba9\u0bc8 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bc7. \u0bae\u0bb1\u0bcd\u0bb1\u0bca\u0bb0\u0bc1 \u0b85\u0ba3\u0bc1\u0b95\u0bc1\u0bae\u0bc1\u0bb1\u0bc8, \u0bae\u0bc1\u0bb4\u0bc1\u0baa\u0bcd \u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0b8e\u0bb3\u0bbf\u0bae\u0bc8\u0baf\u0bbe\u0b95\u0b95\u0bcd \u0b95\u0bc7\u0b9f\u0bcd\u0b9f\u0bc1, \u0baa\u0bbf\u0bb1\u0b95\u0bc1 \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf \u0b9a\u0bc6\u0baf\u0bcd\u0bb5\u0ba4\u0bc1"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 40,
+    "start": 144.12,
+    "end": 148.12,
+    "original_text": "deliver that entire speech yourself.",
+    "translations": {
+      "en": "deliver that entire speech yourself.",
+      "tanglish": "\u0b85\u0ba8\u0bcd\u0ba4 \u0bae\u0bc1\u0bb4\u0bc1 \u0b89\u0bb0\u0bc8\u0baf\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bc7 \u0b9a\u0bca\u0bb2\u0bcd\u0bb2\u0bc1\u0b99\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 41,
+    "start": 146.0,
+    "end": 152.0,
+    "original_text": "So there are several ways to go about it, but what I recommend is to combine them all together,",
+    "translations": {
+      "en": "So there are several ways to go about it, but what I recommend is to combine them all together,",
+      "tanglish": "\u0b8e\u0ba9\u0bb5\u0bc7 \u0b87\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf \u0b9a\u0bc6\u0bb2\u0bcd\u0bb2 \u0baa\u0bb2 \u0bb5\u0bb4\u0bbf\u0b95\u0bb3\u0bcd \u0b89\u0bb3\u0bcd\u0bb3\u0ba9, \u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0ba8\u0bbe\u0ba9\u0bcd \u0baa\u0bb0\u0bbf\u0ba8\u0bcd\u0ba4\u0bc1\u0bb0\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd, \u0b85\u0bb5\u0bc8 \u0b85\u0ba9\u0bc8\u0ba4\u0bcd\u0ba4\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0b92\u0ba9\u0bcd\u0bb1\u0bbe\u0b95 \u0b87\u0ba3\u0bc8\u0b95\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 42,
+    "start": 152.0,
+    "end": 158.0,
+    "original_text": "and I call this approach easy to heart imitation. Easy to heart imitation is based on the",
+    "translations": {
+      "en": "and I call this approach easy to heart imitation. Easy to heart imitation is based on the",
+      "tanglish": "\u0ba8\u0bbe\u0ba9\u0bcd \u0b87\u0ba8\u0bcd\u0ba4 \u0b85\u0ba3\u0bc1\u0b95\u0bc1\u0bae\u0bc1\u0bb1\u0bc8\u0baf\u0bc8 \u0b87\u0ba4\u0baf\u0baa\u0bcd \u0baa\u0bbf\u0bb0\u0ba4\u0bbf\u0baa\u0bb2\u0bbf\u0baa\u0bcd\u0baa\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0b8e\u0bb3\u0bbf\u0ba4\u0bbe\u0ba9\u0ba4\u0bc1 \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0b85\u0bb4\u0bc8\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc7\u0ba9\u0bcd. \u0b87\u0ba4\u0baf\u0ba4\u0bcd\u0ba4\u0bc8 \u0b8e\u0bb3\u0bbf\u0ba4\u0bbf\u0bb2\u0bcd \u0baa\u0bbf\u0ba9\u0bcd\u0baa\u0bb1\u0bcd\u0bb1\u0bc1\u0bb5\u0ba4\u0bc1 \u0b85\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bc8\u0baf\u0bbe\u0b95 \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0ba4\u0bc1"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 43,
+    "start": 158.0,
+    "end": 164.16,
+    "original_text": "concept of progressive training. The idea is that you start with something easy, and then increase",
+    "translations": {
+      "en": "concept of progressive training. The idea is that you start with something easy, and then increase",
+      "tanglish": "\u0bae\u0bc1\u0bb1\u0bcd\u0baa\u0bcb\u0b95\u0bcd\u0b95\u0bbe\u0ba9 \u0baa\u0baf\u0bbf\u0bb1\u0bcd\u0b9a\u0bbf\u0baf\u0bbf\u0ba9\u0bcd \u0b95\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1. \u0baf\u0bcb\u0b9a\u0ba9\u0bc8 \u0b8e\u0ba9\u0bcd\u0ba9\u0bb5\u0bc6\u0ba9\u0bcd\u0bb1\u0bbe\u0bb2\u0bcd, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0bb3\u0bbf\u0ba4\u0bbe\u0ba9 \u0b92\u0ba9\u0bcd\u0bb1\u0bc8\u0ba4\u0bcd \u0ba4\u0bca\u0b9f\u0b99\u0bcd\u0b95\u0bbf, \u0baa\u0bbf\u0ba9\u0bcd\u0ba9\u0bb0\u0bcd \u0b85\u0ba4\u0bbf\u0b95\u0bb0\u0bbf\u0b95\u0bcd\u0b95 \u0bb5\u0bc7\u0ba3\u0bcd\u0b9f\u0bc1\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 44,
+    "start": 164.16,
+    "end": 170.4,
+    "original_text": "the difficulty of the activity, forcing yourself to get better. A number of studies have found",
+    "translations": {
+      "en": "the difficulty of the activity, forcing yourself to get better. A number of studies have found",
+      "tanglish": "\u0b9a\u0bc6\u0baf\u0bb2\u0bcd\u0baa\u0bbe\u0b9f\u0bcd\u0b9f\u0bbf\u0ba9\u0bcd \u0b9a\u0bbf\u0bb0\u0bae\u0bae\u0bcd, \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0bae\u0bc7\u0bae\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4 \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0b95\u0b9f\u0bcd\u0b9f\u0bbe\u0baf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1. \u0baa\u0bb2 \u0b86\u0baf\u0bcd\u0bb5\u0bc1\u0b95\u0bb3\u0bcd \u0b95\u0ba3\u0bcd\u0b9f\u0bb1\u0bbf\u0ba8\u0bcd\u0ba4\u0bc1\u0bb3\u0bcd\u0bb3\u0ba9"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 45,
+    "start": 170.4,
+    "end": 180.4,
+    "original_text": "this kind of training to be very effective. Here's how you can apply this concept.",
+    "translations": {
+      "en": "this kind of training to be very effective. Here's how you can apply this concept.",
+      "tanglish": "\u0b87\u0ba8\u0bcd\u0ba4 \u0bb5\u0b95\u0bc8\u0baf\u0bbe\u0ba9 \u0baa\u0baf\u0bbf\u0bb1\u0bcd\u0b9a\u0bbf \u0bae\u0bbf\u0b95\u0bb5\u0bc1\u0bae\u0bcd \u0baa\u0baf\u0ba9\u0bc1\u0bb3\u0bcd\u0bb3\u0ba4\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd. \u0b87\u0ba8\u0bcd\u0ba4 \u0b95\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc8 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b8e\u0bb5\u0bcd\u0bb5\u0bbe\u0bb1\u0bc1 \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bb2\u0bbe\u0bae\u0bcd \u0b8e\u0ba9\u0bcd\u0baa\u0ba4\u0bc1 \u0b87\u0b99\u0bcd\u0b95\u0bc7."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 46,
+    "start": 175.0,
+    "end": 181.08,
+    "original_text": "Start by imitating small portions of speech first, light phrases and short sentences.",
+    "translations": {
+      "en": "Start by imitating small portions of speech first, light phrases and short sentences.",
+      "tanglish": "\u0bae\u0bc1\u0ba4\u0bb2\u0bbf\u0bb2\u0bcd \u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bbf\u0ba9\u0bcd \u0b9a\u0bbf\u0bb1\u0bbf\u0baf \u0baa\u0b95\u0bc1\u0ba4\u0bbf\u0b95\u0bb3\u0bcd, \u0bb2\u0bc7\u0b9a\u0bbe\u0ba9 \u0b9a\u0bca\u0bb1\u0bcd\u0bb1\u0bca\u0b9f\u0bb0\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b95\u0bc1\u0bb1\u0bc1\u0b95\u0bbf\u0baf \u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bbf\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0ba9\u0bcd\u0baa\u0bb1\u0bcd\u0bb1\u0bc1\u0bb5\u0ba4\u0ba9\u0bcd \u0bae\u0bc2\u0bb2\u0bae\u0bcd \u0ba4\u0bca\u0b9f\u0b99\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 47,
+    "start": 181.08,
+    "end": 187.08,
+    "original_text": "Then move on to imitating larger portions of speech, light long sentences, or even groups",
+    "translations": {
+      "en": "Then move on to imitating larger portions of speech, light long sentences, or even groups",
+      "tanglish": "\u0baa\u0bbf\u0bb1\u0b95\u0bc1, \u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bbf\u0ba9\u0bcd \u0baa\u0bc6\u0bb0\u0bbf\u0baf \u0baa\u0b95\u0bc1\u0ba4\u0bbf\u0b95\u0bb3\u0bcd, \u0bb2\u0bc7\u0b9a\u0bbe\u0ba9 \u0ba8\u0bc0\u0ba3\u0bcd\u0b9f \u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bbf\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b95\u0bc1\u0bb4\u0bc1\u0b95\u0bcd\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0ba9\u0bcd\u0baa\u0bb1\u0bcd\u0bb1\u0bb5\u0bc1\u0bae\u0bcd"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 48,
+    "start": 187.08,
+    "end": 188.08,
+    "original_text": "of sentences.",
+    "translations": {
+      "en": "of sentences.",
+      "tanglish": "\u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bbf\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bbf\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 49,
+    "start": 188.08,
+    "end": 193.52,
+    "original_text": "And finally, try to deliver the entire speech on your own.",
+    "translations": {
+      "en": "And finally, try to deliver the entire speech on your own.",
+      "tanglish": "\u0b87\u0bb1\u0bc1\u0ba4\u0bbf\u0baf\u0bbe\u0b95, \u0bae\u0bc1\u0bb4\u0bc1 \u0b89\u0bb0\u0bc8\u0baf\u0bc8\u0baf\u0bc1\u0bae\u0bcd \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bc7 \u0bb5\u0bb4\u0b99\u0bcd\u0b95 \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 50,
+    "start": 193.52,
+    "end": 196.28,
+    "original_text": "This technique offers many benefits.",
+    "translations": {
+      "en": "This technique offers many benefits.",
+      "tanglish": "\u0b87\u0ba8\u0bcd\u0ba4 \u0ba8\u0bc1\u0b9f\u0bcd\u0baa\u0bae\u0bcd \u0baa\u0bb2 \u0ba8\u0ba9\u0bcd\u0bae\u0bc8\u0b95\u0bb3\u0bc8 \u0bb5\u0bb4\u0b99\u0bcd\u0b95\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 51,
+    "start": 196.28,
+    "end": 202.56,
+    "original_text": "You get to listen and imitate correct English, which helps you learn to form sentences properly.",
+    "translations": {
+      "en": "You get to listen and imitate correct English, which helps you learn to form sentences properly.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b9a\u0bb0\u0bbf\u0baf\u0bbe\u0ba9 \u0b86\u0b99\u0bcd\u0b95\u0bbf\u0bb2\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bcd \u0b95\u0bc7\u0b9f\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd \u0baa\u0bbf\u0ba9\u0bcd\u0baa\u0bb1\u0bcd\u0bb1\u0bb5\u0bc1\u0bae\u0bcd \u0bae\u0bc1\u0b9f\u0bbf\u0baf\u0bc1\u0bae\u0bcd, \u0b87\u0ba4\u0bc1 \u0bb5\u0bbe\u0b95\u0bcd\u0b95\u0bbf\u0baf\u0b99\u0bcd\u0b95\u0bb3\u0bc8 \u0b9a\u0bb0\u0bbf\u0baf\u0bbe\u0b95 \u0b85\u0bae\u0bc8\u0b95\u0bcd\u0b95 \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0bb3 \u0b89\u0ba4\u0bb5\u0bc1\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 52,
+    "start": 202.56,
+    "end": 204.84,
+    "original_text": "You get to learn idioms, expressions.",
+    "translations": {
+      "en": "You get to learn idioms, expressions.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bb4\u0bae\u0bca\u0bb4\u0bbf\u0b95\u0bb3\u0bcd, \u0bb5\u0bc6\u0bb3\u0bbf\u0baa\u0bcd\u0baa\u0bbe\u0b9f\u0bc1\u0b95\u0bb3\u0bcd \u0b86\u0b95\u0bbf\u0baf\u0bb5\u0bb1\u0bcd\u0bb1\u0bc8\u0b95\u0bcd \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0bb3\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 53,
+    "start": 205.0,
+    "end": 210.0,
+    "original_text": "and other speaking patterns that I use in day-to-day conversations.",
+    "translations": {
+      "en": "and other speaking patterns that I use in day-to-day conversations.",
+      "tanglish": "\u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0b85\u0ba9\u0bcd\u0bb1\u0bbe\u0b9f \u0b89\u0bb0\u0bc8\u0baf\u0bbe\u0b9f\u0bb2\u0bcd\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0ba8\u0bbe\u0ba9\u0bcd \u0baa\u0baf\u0ba9\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd \u0baa\u0bbf\u0bb1 \u0baa\u0bc7\u0b9a\u0bcd\u0b9a\u0bc1 \u0bae\u0bc1\u0bb1\u0bc8\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 54,
+    "start": 210.0,
+    "end": 212.0,
+    "original_text": "You get to learn grammar.",
+    "translations": {
+      "en": "You get to learn grammar.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0bb2\u0b95\u0bcd\u0b95\u0ba3\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bcd \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0bb3\u0bb2\u0bbe\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 55,
+    "start": 212.0,
+    "end": 218.0,
+    "original_text": "When you imitate other people, you learn grammar through a process called implicit learning.",
+    "translations": {
+      "en": "When you imitate other people, you learn grammar through a process called implicit learning.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0bae\u0bb1\u0bcd\u0bb1\u0bb5\u0bb0\u0bcd\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bbf\u0ba9\u0bcd\u0baa\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd\u0baa\u0bcb\u0ba4\u0bc1, \u200b\u200b\u0bae\u0bb1\u0bc8\u0bae\u0bc1\u0b95\u0bae\u0bbe\u0ba9 \u0b95\u0bb1\u0bcd\u0bb1\u0bb2\u0bcd \u0b8e\u0ba9\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bb2\u0bcd\u0bae\u0bc1\u0bb1\u0bc8\u0baf\u0bbf\u0ba9\u0bcd \u0bae\u0bc2\u0bb2\u0bae\u0bcd \u0b87\u0bb2\u0b95\u0bcd\u0b95\u0ba3\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bcd \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 56,
+    "start": 218.0,
+    "end": 222.0,
+    "original_text": "This is the process where the learning happens without your awareness.",
+    "translations": {
+      "en": "This is the process where the learning happens without your awareness.",
+      "tanglish": "\u0b87\u0ba4\u0bc1 \u0b89\u0b99\u0bcd\u0b95\u0bb3\u0bc1\u0b95\u0bcd\u0b95\u0bc1 \u0ba4\u0bc6\u0bb0\u0bbf\u0baf\u0bbe\u0bae\u0bb2\u0bc7\u0baf\u0bc7 \u0b95\u0bb1\u0bcd\u0bb1\u0bb2\u0bcd \u0ba8\u0b9f\u0b95\u0bcd\u0b95\u0bc1\u0bae\u0bcd \u0b9a\u0bc6\u0baf\u0bb2\u0bcd\u0bae\u0bc1\u0bb1\u0bc8\u0baf\u0bbe\u0b95\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 57,
+    "start": 222.0,
+    "end": 227.0,
+    "original_text": "This is how babies and children learn grammar rules of the first language.",
+    "translations": {
+      "en": "This is how babies and children learn grammar rules of the first language.",
+      "tanglish": "\u0b95\u0bc1\u0bb4\u0ba8\u0bcd\u0ba4\u0bc8\u0b95\u0bb3\u0bc1\u0bae\u0bcd \u0b95\u0bc1\u0bb4\u0ba8\u0bcd\u0ba4\u0bc8\u0b95\u0bb3\u0bc1\u0bae\u0bcd \u0bae\u0bc1\u0ba4\u0bb2\u0bcd \u0bae\u0bca\u0bb4\u0bbf\u0baf\u0bbf\u0ba9\u0bcd \u0b87\u0bb2\u0b95\u0bcd\u0b95\u0ba3 \u0bb5\u0bbf\u0ba4\u0bbf\u0b95\u0bb3\u0bc8 \u0b87\u0baa\u0bcd\u0baa\u0b9f\u0bbf\u0ba4\u0bcd\u0ba4\u0bbe\u0ba9\u0bcd \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0b95\u0bbf\u0bb1\u0bbe\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 58,
+    "start": 227.0,
+    "end": 231.0,
+    "original_text": "When you imitate, you don't think about grammar.",
+    "translations": {
+      "en": "When you imitate, you don't think about grammar.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bbf\u0ba9\u0bcd\u0baa\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0baa\u0bcb\u0ba4\u0bc1, \u200b\u200b\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0bb2\u0b95\u0bcd\u0b95\u0ba3\u0ba4\u0bcd\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf \u0b9a\u0bbf\u0ba8\u0bcd\u0ba4\u0bbf\u0b95\u0bcd\u0b95 \u0bae\u0bbe\u0b9f\u0bcd\u0b9f\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 59,
+    "start": 231.0,
+    "end": 235.0,
+    "original_text": "You're not trying to understand why the present perfect tense is due.",
+    "translations": {
+      "en": "You're not trying to understand why the present perfect tense is due.",
+      "tanglish": "\u0ba8\u0bbf\u0b95\u0bb4\u0bcd\u0b95\u0bbe\u0bb2 \u0b9a\u0bb0\u0bbf\u0baf\u0bbe\u0ba9 \u0ba8\u0bc7\u0bb0\u0bae\u0bcd \u0b8f\u0ba9\u0bcd \u0b8e\u0ba9\u0bcd\u0bb1\u0bc1 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0baa\u0bc1\u0bb0\u0bbf\u0ba8\u0bcd\u0ba4\u0bc1\u0b95\u0bca\u0bb3\u0bcd\u0bb3 \u0bae\u0bc1\u0baf\u0bb1\u0bcd\u0b9a\u0bbf\u0b95\u0bcd\u0b95\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 60,
+    "start": 234.0,
+    "end": 241.48,
+    "original_text": "Just in this situation or in that situation, instead, you're focused on communication,",
+    "translations": {
+      "en": "Just in this situation or in that situation, instead, you're focused on communication,",
+      "tanglish": "\u0b87\u0ba8\u0bcd\u0ba4 \u0b9a\u0bc2\u0bb4\u0bcd\u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bbf\u0bb2\u0bcd \u0b85\u0bb2\u0bcd\u0bb2\u0ba4\u0bc1 \u0b85\u0ba8\u0bcd\u0ba4 \u0b9a\u0bc2\u0bb4\u0bcd\u0ba8\u0bbf\u0bb2\u0bc8\u0baf\u0bbf\u0bb2\u0bcd, \u0b85\u0ba4\u0bb1\u0bcd\u0b95\u0bc1 \u0baa\u0ba4\u0bbf\u0bb2\u0bbe\u0b95, \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0b95\u0bb5\u0bb2\u0bcd\u0ba4\u0bca\u0b9f\u0bb0\u0bcd\u0baa\u0bc1\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0b95\u0bb5\u0ba9\u0bae\u0bcd \u0b9a\u0bc6\u0bb2\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd,"
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 61,
+    "start": 241.48,
+    "end": 245.2,
+    "original_text": "on understanding and expressing ideas.",
+    "translations": {
+      "en": "on understanding and expressing ideas.",
+      "tanglish": "\u0b95\u0bb0\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0b95\u0bcd\u0b95\u0bb3\u0bc8\u0baa\u0bcd \u0baa\u0bc1\u0bb0\u0bbf\u0ba8\u0bcd\u0ba4\u0bc1\u0b95\u0bca\u0bb3\u0bcd\u0bb5\u0ba4\u0bc1 \u0bae\u0bb1\u0bcd\u0bb1\u0bc1\u0bae\u0bcd \u0bb5\u0bc6\u0bb3\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bc1\u0ba4\u0bcd\u0ba4\u0bc1\u0bb5\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 62,
+    "start": 245.2,
+    "end": 249.36,
+    "original_text": "You're still learning grammar, but you're not aware that is happening.",
+    "translations": {
+      "en": "You're still learning grammar, but you're not aware that is happening.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b87\u0ba9\u0bcd\u0ba9\u0bc1\u0bae\u0bcd \u0b87\u0bb2\u0b95\u0bcd\u0b95\u0ba3\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bcd \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd \u0b95\u0bca\u0ba3\u0bcd\u0b9f\u0bbf\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0bc0\u0bb0\u0bcd\u0b95\u0bb3\u0bcd, \u0b86\u0ba9\u0bbe\u0bb2\u0bcd \u0b85\u0ba4\u0bc1 \u0ba8\u0b9f\u0baa\u0bcd\u0baa\u0ba4\u0bc8 \u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b85\u0bb1\u0bbf\u0baf\u0bb5\u0bbf\u0bb2\u0bcd\u0bb2\u0bc8."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 63,
+    "start": 249.36,
+    "end": 252.6,
+    "original_text": "This is one of the proper ways to learn grammar.",
+    "translations": {
+      "en": "This is one of the proper ways to learn grammar.",
+      "tanglish": "\u0b87\u0bb2\u0b95\u0bcd\u0b95\u0ba3\u0ba4\u0bcd\u0ba4\u0bc8\u0b95\u0bcd \u0b95\u0bb1\u0bcd\u0bb1\u0bc1\u0b95\u0bcd\u0b95\u0bca\u0bb3\u0bcd\u0bb5\u0ba4\u0bb1\u0bcd\u0b95\u0bbe\u0ba9 \u0b9a\u0bb0\u0bbf\u0baf\u0bbe\u0ba9 \u0bb5\u0bb4\u0bbf\u0b95\u0bb3\u0bbf\u0bb2\u0bcd \u0b87\u0ba4\u0bc1\u0bb5\u0bc1\u0bae\u0bcd \u0b92\u0ba9\u0bcd\u0bb1\u0bbe\u0b95\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 64,
+    "start": 252.6,
+    "end": 256.2,
+    "original_text": "Okay, that concludes this video.",
+    "translations": {
+      "en": "Okay, that concludes this video.",
+      "tanglish": "\u0b9a\u0bb0\u0bbf, \u0b85\u0ba4\u0bc1 \u0b87\u0ba8\u0bcd\u0ba4 \u0bb5\u0bc0\u0b9f\u0bbf\u0baf\u0bcb\u0bb5\u0bc8 \u0bae\u0bc1\u0b9f\u0bbf\u0b95\u0bcd\u0b95\u0bbf\u0bb1\u0ba4\u0bc1."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 65,
+    "start": 256.2,
+    "end": 262.0,
+    "original_text": "To help you get started, I've put together a step by step tutorial on this technique.",
+    "translations": {
+      "en": "To help you get started, I've put together a step by step tutorial on this technique.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0ba4\u0bca\u0b9f\u0b99\u0bcd\u0b95\u0bc1\u0bb5\u0ba4\u0bb1\u0bcd\u0b95\u0bc1 \u0b89\u0ba4\u0bb5, \u0b87\u0ba8\u0bcd\u0ba4 \u0ba8\u0bc1\u0b9f\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0bc8\u0baa\u0bcd \u0baa\u0bb1\u0bcd\u0bb1\u0bbf\u0baf \u0baa\u0b9f\u0bbf\u0baa\u0bcd\u0baa\u0b9f\u0bbf\u0baf\u0bbe\u0ba9 \u0baa\u0baf\u0bbf\u0bb1\u0bcd\u0b9a\u0bbf\u0baf\u0bc8 \u0ba8\u0bbe\u0ba9\u0bcd \u0b92\u0ba9\u0bcd\u0bb1\u0bbe\u0b95 \u0b87\u0ba3\u0bc8\u0ba4\u0bcd\u0ba4\u0bc1\u0bb3\u0bcd\u0bb3\u0bc7\u0ba9\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 66,
+    "start": 262.0,
+    "end": 264.0,
+    "original_text": "If you're interested, click here to go.",
+    "translations": {
+      "en": "If you're interested, click here to go.",
+      "tanglish": "\u0ba8\u0bc0\u0b99\u0bcd\u0b95\u0bb3\u0bcd \u0b86\u0bb0\u0bcd\u0bb5\u0bae\u0bbe\u0b95 \u0b87\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bbe\u0bb2\u0bcd, \u0b9a\u0bc6\u0bb2\u0bcd\u0bb2 \u0b87\u0b99\u0bcd\u0b95\u0bc7 \u0b95\u0bbf\u0bb3\u0bbf\u0b95\u0bcd \u0b9a\u0bc6\u0baf\u0bcd\u0baf\u0bb5\u0bc1\u0bae\u0bcd."
+    },
+    "embeddings": {}
+  },
+  {
+    "segment_index": 67,
+    "start": 263.0,
+    "end": 265.0,
+    "original_text": "tutorial.",
+    "translations": {
+      "en": "tutorial.",
+      "tanglish": "\u0baa\u0baf\u0bbf\u0bb1\u0bcd\u0b9a\u0bbf."
+    },
+    "embeddings": {}
+  }
+]
